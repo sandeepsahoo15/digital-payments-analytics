@@ -54,8 +54,8 @@ ax.set_title("Ticket size by category")
 fig.tight_layout(); fig.savefig(IMG / "eda_amount_by_category.png"); plt.close(fig)
 
 # ---------- 3. Monthly trends ----------
-m = tx.groupby("txn_month").agg(attempts=("transaction_id", "count"), successes=("is_success", "sum"),
-                                active=("customer_id", "nunique"))
+m = tx.groupby("txn_month").agg(attempts=("transaction_id", "count"), successes=("is_success", "sum"))
+m["active"] = ok.groupby("txn_month").customer_id.nunique()   # active = at least one successful payment, as in the SQL
 m["tpv"] = ok.groupby("txn_month").amount.sum()
 m["success_rate"] = m.successes / m.attempts * 100
 m.round(2).to_csv(OUT / "monthly_trend.csv")
