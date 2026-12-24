@@ -1,0 +1,5 @@
+device_type,attempts,failure_rate_pct
+Web,58032,5.13
+Unknown,799,5.13
+Android,552053,4.21
+iOS,142286,4.16

@@ -1,0 +1,16 @@
+city_tier,acquisition_channel,customers,pct_active_last_60d
+Tier 1,Referral,1760,73.4
+Tier 1,Organic,2734,68.0
+Tier 1,Search Ads,1143,58.3
+Tier 1,Paid Social,1619,56.8
+Tier 1,Cashback Campaign,2157,14.0
+Tier 2,Referral,1246,73.5
+Tier 2,Organic,2063,71.2
+Tier 2,Search Ads,866,64.4
+Tier 2,Paid Social,1201,61.9
+Tier 2,Cashback Campaign,1516,14.1
+Tier 3,Referral,703,73.0
+Tier 3,Organic,1114,70.1
+Tier 3,Paid Social,638,66.3
+Tier 3,Search Ads,493,64.9
+Tier 3,Cashback Campaign,747,12.7

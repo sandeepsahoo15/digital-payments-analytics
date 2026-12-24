@@ -1,0 +1,34 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.972
+Model:                            OLS   Adj. R-squared:                  0.970
+Method:                 Least Squares   F-statistic:                     592.4
+Date:                Wed, 16 Dec 2026   Prob (F-statistic):          1.26e-127
+Time:                        19:06:29   Log-Likelihood:                -1117.6
+No. Observations:                 183   AIC:                             2257.
+Df Residuals:                     172   BIC:                             2293.
+Df Model:                          10                                         
+Covariance Type:            nonrobust                                         
+===================================================================================================
+                                      coef    std err          t      P>|t|      [0.025      0.975]
+---------------------------------------------------------------------------------------------------
+Intercept                        2317.2927     27.224     85.121      0.000    2263.557    2371.028
+C(dow, Treatment('Wed'))[T.Fri]   -14.3618     31.106     -0.462      0.645     -75.761      47.038
+C(dow, Treatment('Wed'))[T.Mon]  -269.6935     30.841     -8.745      0.000    -330.570    -208.817
+C(dow, Treatment('Wed'))[T.Sat]   649.5791     31.108     20.881      0.000     588.176     710.982
+C(dow, Treatment('Wed'))[T.Sun]   846.1738     31.111     27.199      0.000     784.766     907.582
+C(dow, Treatment('Wed'))[T.Thu]   -15.7488     31.100     -0.506      0.613     -77.136      45.639
+C(dow, Treatment('Wed'))[T.Tue]   -14.9377     31.100     -0.480      0.632     -76.325      46.450
+t                                   3.4437      0.182     18.973      0.000       3.085       3.802
+salary                            482.0819     23.033     20.930      0.000     436.617     527.547
+month_end                        -394.5871     22.156    -17.810      0.000    -438.319    -350.855
+festive                           937.9319     26.033     36.029      0.000     886.547     989.317
+==============================================================================
+Omnibus:                       23.760   Durbin-Watson:                   1.447
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               45.525
+Skew:                           0.630   Prob(JB):                     1.30e-10
+Kurtosis:                       5.093   Cond. No.                         787.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

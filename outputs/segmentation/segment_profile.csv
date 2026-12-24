@@ -1,0 +1,6 @@
+segment,customers,recency_days,frequency,monetary,R,F,M,tpv_share_pct,recommended_action
+High-value,5180,2.0,63.0,71427.1,4.3,4.46,4.39,56.27,"Protect: priority support, premium card/BNPL offers, no blanket discounts"
+At-risk,4127,99.0,41.0,48249.81,2.14,3.89,3.95,29.99,"Win back now: personalised re-engagement, check for recent failed payments"
+Frequent,3656,2.0,16.5,15395.19,4.14,2.31,2.24,7.07,"Grow ticket size: cross-sell higher-value categories (travel, electronics)"
+Low-engagement,4105,167.0,12.0,11817.73,1.61,1.89,1.98,6.24,Low-cost re-activation only; do not spend cashback here
+Occasional,2077,143.0,2.0,1563.09,2.19,1.0,1.01,0.43,Build habit: tried us a few times; nudge bill payments and recharges to create a routine

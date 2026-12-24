@@ -1,0 +1,21 @@
+customer_id,city,city_tier,acquisition_channel,txns,tpv_inr,categories_used,last_txn_date,overall_rank,rank_in_city
+C004155,Delhi,Tier 1,Organic,683,1796604,10,2026-11-30,1,1
+C000340,Bengaluru,Tier 1,Organic,501,1281361,10,2026-11-30,2,1
+C003811,Mumbai,Tier 1,Organic,260,764588,10,2026-11-16,3,1
+C000230,Mumbai,Tier 1,Referral,385,695022,10,2026-10-28,4,2
+C002121,Chandigarh,Tier 2,Referral,246,686698,10,2026-11-24,5,1
+C000473,Kolkata,Tier 1,Organic,195,685089,10,2026-11-28,6,1
+C000739,Bhubaneswar,Tier 2,Referral,326,661560,10,2026-11-30,7,1
+C002428,Bengaluru,Tier 1,Referral,317,635321,10,2026-11-30,8,2
+C001893,Mumbai,Tier 1,Referral,251,633005,10,2026-11-30,9,3
+C002669,Delhi,Tier 1,Referral,265,631971,10,2026-11-30,10,2
+C005736,Hyderabad,Tier 1,Organic,182,628982,10,2026-11-27,11,1
+C005986,Bengaluru,Tier 1,Organic,237,621026,10,2026-11-30,12,3
+C000152,Pune,Tier 1,Paid Social,237,620709,10,2026-11-29,13,1
+C004568,Mumbai,Tier 1,Referral,200,594943,10,2026-11-28,14,4
+C007272,Hyderabad,Tier 1,Organic,174,579616,10,2026-11-30,15,2
+C002275,Mumbai,Tier 1,Search Ads,190,575117,10,2026-11-30,16,5
+C002036,Hyderabad,Tier 1,Paid Social,140,573431,10,2026-11-29,17,3
+C010924,Hyderabad,Tier 1,Referral,219,568205,10,2026-11-30,18,4
+C011856,Surat,Tier 2,Organic,205,543486,10,2026-11-30,19,1
+C001744,Delhi,Tier 1,Organic,228,540561,10,2026-08-29,20,3

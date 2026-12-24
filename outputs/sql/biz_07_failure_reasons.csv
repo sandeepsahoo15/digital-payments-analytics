@@ -1,0 +1,6 @@
+failure_reason,failure_type,failures,share_pct
+Insufficient balance,User-side,10347,32.1
+Incorrect PIN,User-side,7332,22.8
+Bank server down,Technical,6519,20.2
+Timeout,Technical,4962,15.4
+Limit exceeded,User-side,3034,9.4

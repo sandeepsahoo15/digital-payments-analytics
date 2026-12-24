@@ -1,0 +1,39 @@
+                              OLS Regression Results                             
+=================================================================================
+Dep. Variable:     np.log(monthly_spend)   R-squared:                       0.477
+Model:                               OLS   Adj. R-squared:                  0.477
+Method:                    Least Squares   F-statistic:                     865.4
+Date:                   Wed, 16 Dec 2026   Prob (F-statistic):               0.00
+Time:                           19:06:25   Log-Likelihood:                -20490.
+No. Observations:                  19145   AIC:                         4.101e+04
+Df Residuals:                      19129   BIC:                         4.114e+04
+Df Model:                             15                                         
+Covariance Type:                     HC1                                         
+=====================================================================================================================================
+                                                                        coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                             7.5774      0.024    320.918      0.000       7.531       7.624
+C(city_tier)[T.Tier 2]                                               -0.3130      0.012    -26.870      0.000      -0.336      -0.290
+C(city_tier)[T.Tier 3]                                               -0.5616      0.014    -39.366      0.000      -0.590      -0.534
+C(age_group)[T.25-34]                                                -0.0008      0.013     -0.060      0.952      -0.027       0.025
+C(age_group)[T.35-44]                                                -0.0103      0.015     -0.681      0.496      -0.040       0.019
+C(age_group)[T.45-54]                                                -0.0043      0.019     -0.230      0.818      -0.041       0.032
+C(age_group)[T.55+]                                                  -0.0074      0.024     -0.308      0.758      -0.054       0.040
+C(age_group)[T.Unknown]                                              -0.0237      0.088     -0.268      0.789      -0.197       0.149
+C(kyc_status)[T.Min KYC]                                              0.0236      0.011      2.132      0.033       0.002       0.045
+C(acquisition_channel, Treatment('Organic'))[T.Cashback Campaign]    -0.1642      0.015    -11.245      0.000      -0.193      -0.136
+C(acquisition_channel, Treatment('Organic'))[T.Paid Social]          -0.1416      0.016     -9.074      0.000      -0.172      -0.111
+C(acquisition_channel, Treatment('Organic'))[T.Referral]              0.0471      0.015      3.187      0.001       0.018       0.076
+C(acquisition_channel, Treatment('Organic'))[T.Search Ads]           -0.0642      0.017     -3.755      0.000      -0.098      -0.031
+C(primary_device)[T.Web]                                             -0.0033      0.024     -0.137      0.891      -0.050       0.043
+C(primary_device)[T.iOS]                                             -0.0226      0.014     -1.629      0.103      -0.050       0.005
+categories                                                            0.2431      0.002     97.673      0.000       0.238       0.248
+==============================================================================
+Omnibus:                      193.925   Durbin-Watson:                   1.882
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              293.651
+Skew:                           0.101   Prob(JB):                     1.72e-64
+Kurtosis:                       3.572   Cond. No.                         122.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC1)

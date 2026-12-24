@@ -1,0 +1,13 @@
+,odds_ratio,ci_low,ci_high,p_value
+Channel: Cashback Campaign (vs Organic),3.6137,2.8398,4.5985,0.0
+Channel: Paid Social (vs Organic),1.0297,0.8602,1.2326,0.7497
+Channel: Referral (vs Organic),0.9202,0.7704,1.0991,0.3587
+Channel: Search Ads (vs Organic),1.2079,0.9888,1.4756,0.0643
+Tier 2 city (vs Tier 1),0.8897,0.7764,1.0195,0.0926
+Tier 3 city (vs Tier 1),0.8259,0.6919,0.9857,0.0341
+Min KYC (vs Full),1.5117,1.3314,1.7163,0.0
+More payments (log),0.2175,0.189,0.2502,0.0
+Failure rate +10 pp,1.8745,1.6687,2.1058,0.0
+Avg ticket (log),0.842,0.7471,0.9488,0.0048
+Each extra category used,1.027,0.9752,1.0816,0.3128
+Received cashback,1.5479,1.2465,1.9222,0.0001

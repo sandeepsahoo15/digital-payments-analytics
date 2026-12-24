@@ -1,0 +1,23 @@
+,pct_missing,note
+transaction_id,0.0,
+customer_id,0.0,
+merchant_id,0.0,
+transaction_datetime,0.0,
+transaction_date,0.0,
+txn_month,0.0,
+txn_hour,0.0,
+weekday,0.0,
+amount,0.0,
+merchant_category,0.0,
+city,0.0,
+state,0.0,
+payment_method,0.0,
+device_type,0.0,
+upi_bank,30.5,blank for non-UPI payments (expected)
+transaction_status,0.0,
+failure_reason,95.73,blank for successful payments (expected)
+is_success,0.0,
+customer_type,0.0,
+cashback,0.0,
+merchant_fee,0.0,
+is_amount_outlier,0.0,

@@ -1,0 +1,6 @@
+,txns,tpv,avg_ticket,categories,active_months
+txns,1.0,0.9,0.15,0.91,0.84
+tpv,0.9,1.0,0.55,0.86,0.76
+avg_ticket,0.15,0.55,1.0,0.2,0.12
+categories,0.91,0.86,0.2,1.0,0.75
+active_months,0.84,0.76,0.12,0.75,1.0

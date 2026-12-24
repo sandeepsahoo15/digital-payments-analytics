@@ -1,0 +1,1501 @@
+merchant_id,merchant_category,merchant_fee_rate
+M00001,Travel,0.016
+M00002,Recharge & Bills,0.005
+M00003,Entertainment,0.014
+M00004,Electronics,0.015
+M00005,Grocery,0.003
+M00006,P2P Transfer,0.0
+M00007,Travel,0.016
+M00008,Travel,0.016
+M00009,Grocery,0.003
+M00010,Recharge & Bills,0.005
+M00011,Recharge & Bills,0.005
+M00012,P2P Transfer,0.0
+M00013,Fashion,0.018
+M00014,Entertainment,0.014
+M00015,Recharge & Bills,0.005
+M00016,Food & Dining,0.012
+M00017,Fuel,0.004
+M00018,Grocery,0.003
+M00019,Entertainment,0.014
+M00020,Fashion,0.018
+M00021,Travel,0.016
+M00022,Food & Dining,0.012
+M00023,P2P Transfer,0.0
+M00024,Pharmacy,0.006
+M00025,Travel,0.016
+M00026,Grocery,0.003
+M00027,Recharge & Bills,0.005
+M00028,Grocery,0.003
+M00029,Grocery,0.003
+M00030,Electronics,0.015
+M00031,Travel,0.016
+M00032,P2P Transfer,0.0
+M00033,Food & Dining,0.012
+M00034,Recharge & Bills,0.005
+M00035,Recharge & Bills,0.005
+M00036,Grocery,0.003
+M00037,Grocery,0.003
+M00038,Recharge & Bills,0.005
+M00039,Food & Dining,0.012
+M00040,Fashion,0.018
+M00041,Recharge & Bills,0.005
+M00042,Entertainment,0.014
+M00043,Electronics,0.015
+M00044,Food & Dining,0.012
+M00045,Entertainment,0.014
+M00046,Entertainment,0.014
+M00047,Recharge & Bills,0.005
+M00048,Food & Dining,0.012
+M00049,Electronics,0.015
+M00050,Grocery,0.003
+M00051,Grocery,0.003
+M00052,Grocery,0.003
+M00053,Travel,0.016
+M00054,Fashion,0.018
+M00055,Electronics,0.015
+M00056,Travel,0.016
+M00057,Recharge & Bills,0.005
+M00058,Fuel,0.004
+M00059,Grocery,0.003
+M00060,Grocery,0.003
+M00061,Fashion,0.018
+M00062,Recharge & Bills,0.005
+M00063,Fuel,0.004
+M00064,Travel,0.016
+M00065,Fashion,0.018
+M00066,Fuel,0.004
+M00067,Fuel,0.004
+M00068,Food & Dining,0.012
+M00069,Grocery,0.003
+M00070,Recharge & Bills,0.005
+M00071,Grocery,0.003
+M00072,Recharge & Bills,0.005
+M00073,Entertainment,0.014
+M00074,Food & Dining,0.012
+M00075,Grocery,0.003
+M00076,Food & Dining,0.012
+M00077,Food & Dining,0.012
+M00078,Fashion,0.018
+M00079,Fuel,0.004
+M00080,Travel,0.016
+M00081,Fashion,0.018
+M00082,Recharge & Bills,0.005
+M00083,Entertainment,0.014
+M00084,Grocery,0.003
+M00085,Grocery,0.003
+M00086,Grocery,0.003
+M00087,Electronics,0.015
+M00088,Recharge & Bills,0.005
+M00089,Grocery,0.003
+M00090,Recharge & Bills,0.005
+M00091,Grocery,0.003
+M00092,Electronics,0.015
+M00093,Recharge & Bills,0.005
+M00094,Recharge & Bills,0.005
+M00095,Food & Dining,0.012
+M00096,Fashion,0.018
+M00097,Food & Dining,0.012
+M00098,Grocery,0.003
+M00099,Grocery,0.003
+M00100,P2P Transfer,0.0
+M00101,Pharmacy,0.006
+M00102,Electronics,0.015
+M00103,Food & Dining,0.012
+M00104,P2P Transfer,0.0
+M00105,Travel,0.016
+M00106,Electronics,0.015
+M00107,Recharge & Bills,0.005
+M00108,Food & Dining,0.012
+M00109,Grocery,0.003
+M00110,Pharmacy,0.006
+M00111,Recharge & Bills,0.005
+M00112,Grocery,0.003
+M00113,Food & Dining,0.012
+M00114,Fuel,0.004
+M00115,Grocery,0.003
+M00116,Entertainment,0.014
+M00117,Travel,0.016
+M00118,Electronics,0.015
+M00119,Recharge & Bills,0.005
+M00120,Fashion,0.018
+M00121,Fuel,0.004
+M00122,Fashion,0.018
+M00123,Grocery,0.003
+M00124,Recharge & Bills,0.005
+M00125,Grocery,0.003
+M00126,Recharge & Bills,0.005
+M00127,Food & Dining,0.012
+M00128,Grocery,0.003
+M00129,Grocery,0.003
+M00130,Fuel,0.004
+M00131,Grocery,0.003
+M00132,P2P Transfer,0.0
+M00133,Fuel,0.004
+M00134,Food & Dining,0.012
+M00135,Fashion,0.018
+M00136,Grocery,0.003
+M00137,P2P Transfer,0.0
+M00138,Recharge & Bills,0.005
+M00139,Travel,0.016
+M00140,Grocery,0.003
+M00141,Recharge & Bills,0.005
+M00142,Recharge & Bills,0.005
+M00143,P2P Transfer,0.0
+M00144,Fuel,0.004
+M00145,Recharge & Bills,0.005
+M00146,Food & Dining,0.012
+M00147,Food & Dining,0.012
+M00148,Fuel,0.004
+M00149,Recharge & Bills,0.005
+M00150,Grocery,0.003
+M00151,Entertainment,0.014
+M00152,Pharmacy,0.006
+M00153,Grocery,0.003
+M00154,Fuel,0.004
+M00155,Grocery,0.003
+M00156,Fashion,0.018
+M00157,Food & Dining,0.012
+M00158,Fashion,0.018
+M00159,Electronics,0.015
+M00160,Travel,0.016
+M00161,Grocery,0.003
+M00162,Pharmacy,0.006
+M00163,Food & Dining,0.012
+M00164,Grocery,0.003
+M00165,Fuel,0.004
+M00166,Recharge & Bills,0.005
+M00167,Entertainment,0.014
+M00168,Entertainment,0.014
+M00169,Food & Dining,0.012
+M00170,P2P Transfer,0.0
+M00171,Food & Dining,0.012
+M00172,Fuel,0.004
+M00173,Food & Dining,0.012
+M00174,P2P Transfer,0.0
+M00175,Grocery,0.003
+M00176,Grocery,0.003
+M00177,Recharge & Bills,0.005
+M00178,P2P Transfer,0.0
+M00179,Pharmacy,0.006
+M00180,Travel,0.016
+M00181,Pharmacy,0.006
+M00182,Pharmacy,0.006
+M00183,Fuel,0.004
+M00184,Food & Dining,0.012
+M00185,Travel,0.016
+M00186,Fashion,0.018
+M00187,Recharge & Bills,0.005
+M00188,Grocery,0.003
+M00189,Travel,0.016
+M00190,Food & Dining,0.012
+M00191,P2P Transfer,0.0
+M00192,Food & Dining,0.012
+M00193,Grocery,0.003
+M00194,Entertainment,0.014
+M00195,Grocery,0.003
+M00196,Grocery,0.003
+M00197,Fashion,0.018
+M00198,Pharmacy,0.006
+M00199,Grocery,0.003
+M00200,Food & Dining,0.012
+M00201,Travel,0.016
+M00202,P2P Transfer,0.0
+M00203,Recharge & Bills,0.005
+M00204,Grocery,0.003
+M00205,Grocery,0.003
+M00206,Food & Dining,0.012
+M00207,Grocery,0.003
+M00208,Fashion,0.018
+M00209,Grocery,0.003
+M00210,Recharge & Bills,0.005
+M00211,Electronics,0.015
+M00212,Fuel,0.004
+M00213,Grocery,0.003
+M00214,Entertainment,0.014
+M00215,Electronics,0.015
+M00216,Travel,0.016
+M00217,Grocery,0.003
+M00218,Grocery,0.003
+M00219,P2P Transfer,0.0
+M00220,Recharge & Bills,0.005
+M00221,Food & Dining,0.012
+M00222,Recharge & Bills,0.005
+M00223,Fashion,0.018
+M00224,P2P Transfer,0.0
+M00225,Food & Dining,0.012
+M00226,P2P Transfer,0.0
+M00227,Grocery,0.003
+M00228,Fuel,0.004
+M00229,Fashion,0.018
+M00230,Grocery,0.003
+M00231,Grocery,0.003
+M00232,Recharge & Bills,0.005
+M00233,P2P Transfer,0.0
+M00234,Fashion,0.018
+M00235,P2P Transfer,0.0
+M00236,Entertainment,0.014
+M00237,Recharge & Bills,0.005
+M00238,Travel,0.016
+M00239,Grocery,0.003
+M00240,Grocery,0.003
+M00241,Entertainment,0.014
+M00242,Entertainment,0.014
+M00243,Food & Dining,0.012
+M00244,Fuel,0.004
+M00245,Fashion,0.018
+M00246,Pharmacy,0.006
+M00247,Fashion,0.018
+M00248,Recharge & Bills,0.005
+M00249,Recharge & Bills,0.005
+M00250,Recharge & Bills,0.005
+M00251,Fashion,0.018
+M00252,Pharmacy,0.006
+M00253,Recharge & Bills,0.005
+M00254,Food & Dining,0.012
+M00255,Food & Dining,0.012
+M00256,Travel,0.016
+M00257,Entertainment,0.014
+M00258,Grocery,0.003
+M00259,Grocery,0.003
+M00260,Fashion,0.018
+M00261,Grocery,0.003
+M00262,Entertainment,0.014
+M00263,Food & Dining,0.012
+M00264,Grocery,0.003
+M00265,P2P Transfer,0.0
+M00266,Grocery,0.003
+M00267,Food & Dining,0.012
+M00268,Grocery,0.003
+M00269,Grocery,0.003
+M00270,Grocery,0.003
+M00271,Grocery,0.003
+M00272,Grocery,0.003
+M00273,Grocery,0.003
+M00274,Fashion,0.018
+M00275,Electronics,0.015
+M00276,Recharge & Bills,0.005
+M00277,Food & Dining,0.012
+M00278,Recharge & Bills,0.005
+M00279,Pharmacy,0.006
+M00280,Entertainment,0.014
+M00281,Grocery,0.003
+M00282,Grocery,0.003
+M00283,Food & Dining,0.012
+M00284,Food & Dining,0.012
+M00285,Fuel,0.004
+M00286,Recharge & Bills,0.005
+M00287,Grocery,0.003
+M00288,Recharge & Bills,0.005
+M00289,Fuel,0.004
+M00290,Grocery,0.003
+M00291,Entertainment,0.014
+M00292,Grocery,0.003
+M00293,P2P Transfer,0.0
+M00294,Grocery,0.003
+M00295,Entertainment,0.014
+M00296,Pharmacy,0.006
+M00297,P2P Transfer,0.0
+M00298,Entertainment,0.014
+M00299,Travel,0.016
+M00300,Fashion,0.018
+M00301,Travel,0.016
+M00302,Grocery,0.003
+M00303,Fuel,0.004
+M00304,Fuel,0.004
+M00305,Entertainment,0.014
+M00306,Recharge & Bills,0.005
+M00307,Recharge & Bills,0.005
+M00308,Fashion,0.018
+M00309,Food & Dining,0.012
+M00310,Grocery,0.003
+M00311,Recharge & Bills,0.005
+M00312,Recharge & Bills,0.005
+M00313,Food & Dining,0.012
+M00314,Food & Dining,0.012
+M00315,Food & Dining,0.012
+M00316,Food & Dining,0.012
+M00317,Recharge & Bills,0.005
+M00318,Electronics,0.015
+M00319,Food & Dining,0.012
+M00320,P2P Transfer,0.0
+M00321,Pharmacy,0.006
+M00322,Recharge & Bills,0.005
+M00323,Food & Dining,0.012
+M00324,Fuel,0.004
+M00325,Entertainment,0.014
+M00326,Fashion,0.018
+M00327,Entertainment,0.014
+M00328,Fuel,0.004
+M00329,Fashion,0.018
+M00330,Food & Dining,0.012
+M00331,Travel,0.016
+M00332,Grocery,0.003
+M00333,Electronics,0.015
+M00334,Pharmacy,0.006
+M00335,Grocery,0.003
+M00336,Fashion,0.018
+M00337,Grocery,0.003
+M00338,Electronics,0.015
+M00339,Grocery,0.003
+M00340,P2P Transfer,0.0
+M00341,Grocery,0.003
+M00342,P2P Transfer,0.0
+M00343,Entertainment,0.014
+M00344,Fashion,0.018
+M00345,Travel,0.016
+M00346,Entertainment,0.014
+M00347,P2P Transfer,0.0
+M00348,Food & Dining,0.012
+M00349,Fashion,0.018
+M00350,Grocery,0.003
+M00351,Fashion,0.018
+M00352,Grocery,0.003
+M00353,Fuel,0.004
+M00354,Fuel,0.004
+M00355,Recharge & Bills,0.005
+M00356,Fuel,0.004
+M00357,Travel,0.016
+M00358,Entertainment,0.014
+M00359,Recharge & Bills,0.005
+M00360,Fashion,0.018
+M00361,P2P Transfer,0.0
+M00362,Grocery,0.003
+M00363,Grocery,0.003
+M00364,Grocery,0.003
+M00365,Fashion,0.018
+M00366,Recharge & Bills,0.005
+M00367,Travel,0.016
+M00368,Fashion,0.018
+M00369,Food & Dining,0.012
+M00370,Pharmacy,0.006
+M00371,Travel,0.016
+M00372,Food & Dining,0.012
+M00373,Food & Dining,0.012
+M00374,Food & Dining,0.012
+M00375,Grocery,0.003
+M00376,Grocery,0.003
+M00377,P2P Transfer,0.0
+M00378,Recharge & Bills,0.005
+M00379,Recharge & Bills,0.005
+M00380,Electronics,0.015
+M00381,Fuel,0.004
+M00382,P2P Transfer,0.0
+M00383,Travel,0.016
+M00384,Recharge & Bills,0.005
+M00385,Recharge & Bills,0.005
+M00386,P2P Transfer,0.0
+M00387,Electronics,0.015
+M00388,P2P Transfer,0.0
+M00389,Grocery,0.003
+M00390,Entertainment,0.014
+M00391,Fashion,0.018
+M00392,Grocery,0.003
+M00393,Fuel,0.004
+M00394,Electronics,0.015
+M00395,Grocery,0.003
+M00396,Recharge & Bills,0.005
+M00397,Entertainment,0.014
+M00398,Food & Dining,0.012
+M00399,Recharge & Bills,0.005
+M00400,Recharge & Bills,0.005
+M00401,Food & Dining,0.012
+M00402,Pharmacy,0.006
+M00403,Travel,0.016
+M00404,Grocery,0.003
+M00405,P2P Transfer,0.0
+M00406,Pharmacy,0.006
+M00407,Food & Dining,0.012
+M00408,Entertainment,0.014
+M00409,Grocery,0.003
+M00410,P2P Transfer,0.0
+M00411,Fashion,0.018
+M00412,Fashion,0.018
+M00413,Grocery,0.003
+M00414,Pharmacy,0.006
+M00415,Grocery,0.003
+M00416,Food & Dining,0.012
+M00417,Grocery,0.003
+M00418,Travel,0.016
+M00419,Grocery,0.003
+M00420,Pharmacy,0.006
+M00421,Fashion,0.018
+M00422,Grocery,0.003
+M00423,Grocery,0.003
+M00424,Grocery,0.003
+M00425,Fashion,0.018
+M00426,Entertainment,0.014
+M00427,Food & Dining,0.012
+M00428,Entertainment,0.014
+M00429,Grocery,0.003
+M00430,Entertainment,0.014
+M00431,P2P Transfer,0.0
+M00432,Travel,0.016
+M00433,Electronics,0.015
+M00434,Entertainment,0.014
+M00435,Grocery,0.003
+M00436,Grocery,0.003
+M00437,Grocery,0.003
+M00438,Recharge & Bills,0.005
+M00439,Travel,0.016
+M00440,Fashion,0.018
+M00441,Entertainment,0.014
+M00442,Grocery,0.003
+M00443,Travel,0.016
+M00444,Grocery,0.003
+M00445,Food & Dining,0.012
+M00446,Electronics,0.015
+M00447,P2P Transfer,0.0
+M00448,Fashion,0.018
+M00449,Grocery,0.003
+M00450,Fashion,0.018
+M00451,Grocery,0.003
+M00452,Pharmacy,0.006
+M00453,Electronics,0.015
+M00454,Grocery,0.003
+M00455,Grocery,0.003
+M00456,Grocery,0.003
+M00457,P2P Transfer,0.0
+M00458,Recharge & Bills,0.005
+M00459,Travel,0.016
+M00460,Fashion,0.018
+M00461,Fuel,0.004
+M00462,Grocery,0.003
+M00463,P2P Transfer,0.0
+M00464,Food & Dining,0.012
+M00465,Fuel,0.004
+M00466,Electronics,0.015
+M00467,Fashion,0.018
+M00468,P2P Transfer,0.0
+M00469,Grocery,0.003
+M00470,Recharge & Bills,0.005
+M00471,Recharge & Bills,0.005
+M00472,Recharge & Bills,0.005
+M00473,Grocery,0.003
+M00474,Grocery,0.003
+M00475,Food & Dining,0.012
+M00476,Food & Dining,0.012
+M00477,Recharge & Bills,0.005
+M00478,Fashion,0.018
+M00479,Fashion,0.018
+M00480,Recharge & Bills,0.005
+M00481,Recharge & Bills,0.005
+M00482,Grocery,0.003
+M00483,Fuel,0.004
+M00484,Food & Dining,0.012
+M00485,Grocery,0.003
+M00486,Recharge & Bills,0.005
+M00487,Recharge & Bills,0.005
+M00488,Food & Dining,0.012
+M00489,Fuel,0.004
+M00490,Fuel,0.004
+M00491,Electronics,0.015
+M00492,Fashion,0.018
+M00493,Fashion,0.018
+M00494,Food & Dining,0.012
+M00495,Travel,0.016
+M00496,Fuel,0.004
+M00497,Recharge & Bills,0.005
+M00498,Fashion,0.018
+M00499,Food & Dining,0.012
+M00500,Fuel,0.004
+M00501,Travel,0.016
+M00502,Pharmacy,0.006
+M00503,P2P Transfer,0.0
+M00504,Recharge & Bills,0.005
+M00505,Fuel,0.004
+M00506,Entertainment,0.014
+M00507,Food & Dining,0.012
+M00508,Entertainment,0.014
+M00509,Recharge & Bills,0.005
+M00510,Grocery,0.003
+M00511,Grocery,0.003
+M00512,Entertainment,0.014
+M00513,Grocery,0.003
+M00514,Food & Dining,0.012
+M00515,Food & Dining,0.012
+M00516,Grocery,0.003
+M00517,Food & Dining,0.012
+M00518,Travel,0.016
+M00519,Grocery,0.003
+M00520,Entertainment,0.014
+M00521,Entertainment,0.014
+M00522,Recharge & Bills,0.005
+M00523,Grocery,0.003
+M00524,Fashion,0.018
+M00525,Grocery,0.003
+M00526,Food & Dining,0.012
+M00527,P2P Transfer,0.0
+M00528,P2P Transfer,0.0
+M00529,Travel,0.016
+M00530,Food & Dining,0.012
+M00531,Electronics,0.015
+M00532,Electronics,0.015
+M00533,Recharge & Bills,0.005
+M00534,Fashion,0.018
+M00535,Grocery,0.003
+M00536,Grocery,0.003
+M00537,Fuel,0.004
+M00538,Grocery,0.003
+M00539,Grocery,0.003
+M00540,Entertainment,0.014
+M00541,P2P Transfer,0.0
+M00542,Fuel,0.004
+M00543,Entertainment,0.014
+M00544,P2P Transfer,0.0
+M00545,Grocery,0.003
+M00546,Recharge & Bills,0.005
+M00547,Recharge & Bills,0.005
+M00548,Grocery,0.003
+M00549,Travel,0.016
+M00550,Recharge & Bills,0.005
+M00551,Recharge & Bills,0.005
+M00552,Grocery,0.003
+M00553,Grocery,0.003
+M00554,Pharmacy,0.006
+M00555,Grocery,0.003
+M00556,Food & Dining,0.012
+M00557,Food & Dining,0.012
+M00558,Recharge & Bills,0.005
+M00559,Fuel,0.004
+M00560,Recharge & Bills,0.005
+M00561,Grocery,0.003
+M00562,Food & Dining,0.012
+M00563,Entertainment,0.014
+M00564,Fashion,0.018
+M00565,Fashion,0.018
+M00566,Fashion,0.018
+M00567,Travel,0.016
+M00568,Grocery,0.003
+M00569,Food & Dining,0.012
+M00570,Fuel,0.004
+M00571,Food & Dining,0.012
+M00572,Entertainment,0.014
+M00573,Recharge & Bills,0.005
+M00574,Travel,0.016
+M00575,Entertainment,0.014
+M00576,Recharge & Bills,0.005
+M00577,Pharmacy,0.006
+M00578,Fuel,0.004
+M00579,Entertainment,0.014
+M00580,Food & Dining,0.012
+M00581,Recharge & Bills,0.005
+M00582,Fuel,0.004
+M00583,Grocery,0.003
+M00584,Recharge & Bills,0.005
+M00585,Pharmacy,0.006
+M00586,Fashion,0.018
+M00587,Grocery,0.003
+M00588,Food & Dining,0.012
+M00589,Grocery,0.003
+M00590,Grocery,0.003
+M00591,P2P Transfer,0.0
+M00592,Recharge & Bills,0.005
+M00593,Food & Dining,0.012
+M00594,Fashion,0.018
+M00595,Grocery,0.003
+M00596,Food & Dining,0.012
+M00597,Electronics,0.015
+M00598,Fashion,0.018
+M00599,P2P Transfer,0.0
+M00600,Fashion,0.018
+M00601,Recharge & Bills,0.005
+M00602,Travel,0.016
+M00603,Pharmacy,0.006
+M00604,Electronics,0.015
+M00605,P2P Transfer,0.0
+M00606,Travel,0.016
+M00607,Pharmacy,0.006
+M00608,Grocery,0.003
+M00609,Travel,0.016
+M00610,Recharge & Bills,0.005
+M00611,Fuel,0.004
+M00612,Fashion,0.018
+M00613,P2P Transfer,0.0
+M00614,P2P Transfer,0.0
+M00615,Food & Dining,0.012
+M00616,Travel,0.016
+M00617,Travel,0.016
+M00618,Food & Dining,0.012
+M00619,Grocery,0.003
+M00620,Grocery,0.003
+M00621,Travel,0.016
+M00622,Recharge & Bills,0.005
+M00623,P2P Transfer,0.0
+M00624,Recharge & Bills,0.005
+M00625,P2P Transfer,0.0
+M00626,Recharge & Bills,0.005
+M00627,Entertainment,0.014
+M00628,Grocery,0.003
+M00629,Fuel,0.004
+M00630,Entertainment,0.014
+M00631,P2P Transfer,0.0
+M00632,Entertainment,0.014
+M00633,Grocery,0.003
+M00634,Recharge & Bills,0.005
+M00635,Grocery,0.003
+M00636,Grocery,0.003
+M00637,Fashion,0.018
+M00638,Electronics,0.015
+M00639,Travel,0.016
+M00640,Pharmacy,0.006
+M00641,Travel,0.016
+M00642,Entertainment,0.014
+M00643,Grocery,0.003
+M00644,Food & Dining,0.012
+M00645,Fashion,0.018
+M00646,Entertainment,0.014
+M00647,Grocery,0.003
+M00648,Fuel,0.004
+M00649,Fashion,0.018
+M00650,Grocery,0.003
+M00651,Recharge & Bills,0.005
+M00652,Pharmacy,0.006
+M00653,Fashion,0.018
+M00654,Food & Dining,0.012
+M00655,Entertainment,0.014
+M00656,Food & Dining,0.012
+M00657,Entertainment,0.014
+M00658,Food & Dining,0.012
+M00659,Fashion,0.018
+M00660,Recharge & Bills,0.005
+M00661,Food & Dining,0.012
+M00662,Pharmacy,0.006
+M00663,Grocery,0.003
+M00664,Grocery,0.003
+M00665,Food & Dining,0.012
+M00666,Electronics,0.015
+M00667,Entertainment,0.014
+M00668,P2P Transfer,0.0
+M00669,Food & Dining,0.012
+M00670,Recharge & Bills,0.005
+M00671,Grocery,0.003
+M00672,Fuel,0.004
+M00673,P2P Transfer,0.0
+M00674,Electronics,0.015
+M00675,Fashion,0.018
+M00676,Recharge & Bills,0.005
+M00677,Pharmacy,0.006
+M00678,Recharge & Bills,0.005
+M00679,Grocery,0.003
+M00680,Food & Dining,0.012
+M00681,Grocery,0.003
+M00682,Grocery,0.003
+M00683,Grocery,0.003
+M00684,Recharge & Bills,0.005
+M00685,Fashion,0.018
+M00686,Food & Dining,0.012
+M00687,Recharge & Bills,0.005
+M00688,P2P Transfer,0.0
+M00689,Travel,0.016
+M00690,Fuel,0.004
+M00691,Food & Dining,0.012
+M00692,Pharmacy,0.006
+M00693,Food & Dining,0.012
+M00694,Food & Dining,0.012
+M00695,Pharmacy,0.006
+M00696,Fuel,0.004
+M00697,Travel,0.016
+M00698,Fashion,0.018
+M00699,Fashion,0.018
+M00700,Food & Dining,0.012
+M00701,Food & Dining,0.012
+M00702,Food & Dining,0.012
+M00703,Grocery,0.003
+M00704,Pharmacy,0.006
+M00705,Food & Dining,0.012
+M00706,Fuel,0.004
+M00707,Entertainment,0.014
+M00708,Travel,0.016
+M00709,Recharge & Bills,0.005
+M00710,Recharge & Bills,0.005
+M00711,P2P Transfer,0.0
+M00712,Fashion,0.018
+M00713,Entertainment,0.014
+M00714,Pharmacy,0.006
+M00715,Travel,0.016
+M00716,Grocery,0.003
+M00717,Fuel,0.004
+M00718,Grocery,0.003
+M00719,Fashion,0.018
+M00720,P2P Transfer,0.0
+M00721,Fuel,0.004
+M00722,Recharge & Bills,0.005
+M00723,Grocery,0.003
+M00724,P2P Transfer,0.0
+M00725,Grocery,0.003
+M00726,Grocery,0.003
+M00727,Food & Dining,0.012
+M00728,Grocery,0.003
+M00729,Recharge & Bills,0.005
+M00730,Fuel,0.004
+M00731,Food & Dining,0.012
+M00732,Grocery,0.003
+M00733,Grocery,0.003
+M00734,Recharge & Bills,0.005
+M00735,Grocery,0.003
+M00736,Electronics,0.015
+M00737,Grocery,0.003
+M00738,Food & Dining,0.012
+M00739,Recharge & Bills,0.005
+M00740,Recharge & Bills,0.005
+M00741,Grocery,0.003
+M00742,Grocery,0.003
+M00743,Pharmacy,0.006
+M00744,Grocery,0.003
+M00745,Recharge & Bills,0.005
+M00746,Recharge & Bills,0.005
+M00747,Food & Dining,0.012
+M00748,Recharge & Bills,0.005
+M00749,Travel,0.016
+M00750,Entertainment,0.014
+M00751,Food & Dining,0.012
+M00752,Food & Dining,0.012
+M00753,Food & Dining,0.012
+M00754,Recharge & Bills,0.005
+M00755,Electronics,0.015
+M00756,Food & Dining,0.012
+M00757,Food & Dining,0.012
+M00758,P2P Transfer,0.0
+M00759,Grocery,0.003
+M00760,Recharge & Bills,0.005
+M00761,Electronics,0.015
+M00762,Grocery,0.003
+M00763,Grocery,0.003
+M00764,Grocery,0.003
+M00765,Pharmacy,0.006
+M00766,Grocery,0.003
+M00767,Grocery,0.003
+M00768,Grocery,0.003
+M00769,Grocery,0.003
+M00770,Fashion,0.018
+M00771,Food & Dining,0.012
+M00772,Fuel,0.004
+M00773,Fashion,0.018
+M00774,Entertainment,0.014
+M00775,Grocery,0.003
+M00776,Entertainment,0.014
+M00777,Fashion,0.018
+M00778,Grocery,0.003
+M00779,Travel,0.016
+M00780,Entertainment,0.014
+M00781,Food & Dining,0.012
+M00782,Pharmacy,0.006
+M00783,Recharge & Bills,0.005
+M00784,Fashion,0.018
+M00785,P2P Transfer,0.0
+M00786,Food & Dining,0.012
+M00787,Entertainment,0.014
+M00788,Food & Dining,0.012
+M00789,Entertainment,0.014
+M00790,Fashion,0.018
+M00791,Grocery,0.003
+M00792,Recharge & Bills,0.005
+M00793,Food & Dining,0.012
+M00794,Grocery,0.003
+M00795,Grocery,0.003
+M00796,Food & Dining,0.012
+M00797,Grocery,0.003
+M00798,Grocery,0.003
+M00799,Electronics,0.015
+M00800,Electronics,0.015
+M00801,Travel,0.016
+M00802,Food & Dining,0.012
+M00803,Pharmacy,0.006
+M00804,Fashion,0.018
+M00805,Grocery,0.003
+M00806,Grocery,0.003
+M00807,Electronics,0.015
+M00808,Grocery,0.003
+M00809,Recharge & Bills,0.005
+M00810,P2P Transfer,0.0
+M00811,Grocery,0.003
+M00812,Grocery,0.003
+M00813,P2P Transfer,0.0
+M00814,Fuel,0.004
+M00815,Grocery,0.003
+M00816,Pharmacy,0.006
+M00817,Pharmacy,0.006
+M00818,Fuel,0.004
+M00819,Fashion,0.018
+M00820,Food & Dining,0.012
+M00821,Grocery,0.003
+M00822,Fashion,0.018
+M00823,Food & Dining,0.012
+M00824,Fashion,0.018
+M00825,Entertainment,0.014
+M00826,Grocery,0.003
+M00827,Fashion,0.018
+M00828,Food & Dining,0.012
+M00829,Pharmacy,0.006
+M00830,Food & Dining,0.012
+M00831,Fashion,0.018
+M00832,Fuel,0.004
+M00833,Recharge & Bills,0.005
+M00834,Fashion,0.018
+M00835,Electronics,0.015
+M00836,Fuel,0.004
+M00837,Travel,0.016
+M00838,P2P Transfer,0.0
+M00839,Recharge & Bills,0.005
+M00840,Fuel,0.004
+M00841,Grocery,0.003
+M00842,Entertainment,0.014
+M00843,Fuel,0.004
+M00844,Recharge & Bills,0.005
+M00845,Grocery,0.003
+M00846,Pharmacy,0.006
+M00847,Recharge & Bills,0.005
+M00848,Electronics,0.015
+M00849,Grocery,0.003
+M00850,P2P Transfer,0.0
+M00851,Grocery,0.003
+M00852,Grocery,0.003
+M00853,Entertainment,0.014
+M00854,Pharmacy,0.006
+M00855,Grocery,0.003
+M00856,Recharge & Bills,0.005
+M00857,Travel,0.016
+M00858,Pharmacy,0.006
+M00859,Recharge & Bills,0.005
+M00860,Fuel,0.004
+M00861,Travel,0.016
+M00862,Travel,0.016
+M00863,Travel,0.016
+M00864,Fuel,0.004
+M00865,Grocery,0.003
+M00866,Pharmacy,0.006
+M00867,Pharmacy,0.006
+M00868,Entertainment,0.014
+M00869,Grocery,0.003
+M00870,Grocery,0.003
+M00871,Travel,0.016
+M00872,Grocery,0.003
+M00873,P2P Transfer,0.0
+M00874,Recharge & Bills,0.005
+M00875,Electronics,0.015
+M00876,Pharmacy,0.006
+M00877,Recharge & Bills,0.005
+M00878,Food & Dining,0.012
+M00879,Fashion,0.018
+M00880,Fuel,0.004
+M00881,Recharge & Bills,0.005
+M00882,Fashion,0.018
+M00883,P2P Transfer,0.0
+M00884,Recharge & Bills,0.005
+M00885,Grocery,0.003
+M00886,Recharge & Bills,0.005
+M00887,Recharge & Bills,0.005
+M00888,Grocery,0.003
+M00889,Grocery,0.003
+M00890,Electronics,0.015
+M00891,Food & Dining,0.012
+M00892,P2P Transfer,0.0
+M00893,Food & Dining,0.012
+M00894,Grocery,0.003
+M00895,Travel,0.016
+M00896,Pharmacy,0.006
+M00897,Food & Dining,0.012
+M00898,Grocery,0.003
+M00899,Grocery,0.003
+M00900,Fuel,0.004
+M00901,Recharge & Bills,0.005
+M00902,Food & Dining,0.012
+M00903,Grocery,0.003
+M00904,Recharge & Bills,0.005
+M00905,P2P Transfer,0.0
+M00906,Fashion,0.018
+M00907,Recharge & Bills,0.005
+M00908,Grocery,0.003
+M00909,Food & Dining,0.012
+M00910,Food & Dining,0.012
+M00911,Travel,0.016
+M00912,Pharmacy,0.006
+M00913,Pharmacy,0.006
+M00914,P2P Transfer,0.0
+M00915,P2P Transfer,0.0
+M00916,P2P Transfer,0.0
+M00917,Grocery,0.003
+M00918,Grocery,0.003
+M00919,Food & Dining,0.012
+M00920,Fuel,0.004
+M00921,Grocery,0.003
+M00922,Entertainment,0.014
+M00923,Fashion,0.018
+M00924,Fuel,0.004
+M00925,Grocery,0.003
+M00926,Food & Dining,0.012
+M00927,Grocery,0.003
+M00928,Entertainment,0.014
+M00929,Fuel,0.004
+M00930,Travel,0.016
+M00931,Food & Dining,0.012
+M00932,Recharge & Bills,0.005
+M00933,Recharge & Bills,0.005
+M00934,Travel,0.016
+M00935,Travel,0.016
+M00936,Grocery,0.003
+M00937,P2P Transfer,0.0
+M00938,Grocery,0.003
+M00939,Pharmacy,0.006
+M00940,Grocery,0.003
+M00941,Food & Dining,0.012
+M00942,Entertainment,0.014
+M00943,Grocery,0.003
+M00944,Recharge & Bills,0.005
+M00945,Recharge & Bills,0.005
+M00946,Food & Dining,0.012
+M00947,Electronics,0.015
+M00948,Entertainment,0.014
+M00949,Pharmacy,0.006
+M00950,Food & Dining,0.012
+M00951,Fuel,0.004
+M00952,Food & Dining,0.012
+M00953,Food & Dining,0.012
+M00954,Grocery,0.003
+M00955,P2P Transfer,0.0
+M00956,Pharmacy,0.006
+M00957,Travel,0.016
+M00958,Fuel,0.004
+M00959,Recharge & Bills,0.005
+M00960,Fuel,0.004
+M00961,Fuel,0.004
+M00962,Recharge & Bills,0.005
+M00963,Grocery,0.003
+M00964,Grocery,0.003
+M00965,P2P Transfer,0.0
+M00966,Recharge & Bills,0.005
+M00967,P2P Transfer,0.0
+M00968,Grocery,0.003
+M00969,Fuel,0.004
+M00970,Grocery,0.003
+M00971,Food & Dining,0.012
+M00972,Grocery,0.003
+M00973,Grocery,0.003
+M00974,Pharmacy,0.006
+M00975,Food & Dining,0.012
+M00976,Fashion,0.018
+M00977,Recharge & Bills,0.005
+M00978,Recharge & Bills,0.005
+M00979,Fuel,0.004
+M00980,Grocery,0.003
+M00981,P2P Transfer,0.0
+M00982,Entertainment,0.014
+M00983,Travel,0.016
+M00984,Recharge & Bills,0.005
+M00985,Grocery,0.003
+M00986,P2P Transfer,0.0
+M00987,Food & Dining,0.012
+M00988,Grocery,0.003
+M00989,Food & Dining,0.012
+M00990,Entertainment,0.014
+M00991,Fashion,0.018
+M00992,Travel,0.016
+M00993,Entertainment,0.014
+M00994,Grocery,0.003
+M00995,P2P Transfer,0.0
+M00996,Recharge & Bills,0.005
+M00997,Fashion,0.018
+M00998,Grocery,0.003
+M00999,P2P Transfer,0.0
+M01000,Food & Dining,0.012
+M01001,Grocery,0.003
+M01002,Recharge & Bills,0.005
+M01003,Grocery,0.003
+M01004,Grocery,0.003
+M01005,Fashion,0.018
+M01006,Recharge & Bills,0.005
+M01007,P2P Transfer,0.0
+M01008,Food & Dining,0.012
+M01009,Electronics,0.015
+M01010,Recharge & Bills,0.005
+M01011,Fashion,0.018
+M01012,Fashion,0.018
+M01013,Recharge & Bills,0.005
+M01014,P2P Transfer,0.0
+M01015,Food & Dining,0.012
+M01016,Grocery,0.003
+M01017,Fashion,0.018
+M01018,Entertainment,0.014
+M01019,Grocery,0.003
+M01020,Recharge & Bills,0.005
+M01021,Pharmacy,0.006
+M01022,Travel,0.016
+M01023,P2P Transfer,0.0
+M01024,Fuel,0.004
+M01025,Fashion,0.018
+M01026,Food & Dining,0.012
+M01027,P2P Transfer,0.0
+M01028,Food & Dining,0.012
+M01029,Travel,0.016
+M01030,Recharge & Bills,0.005
+M01031,Fuel,0.004
+M01032,Electronics,0.015
+M01033,Recharge & Bills,0.005
+M01034,Pharmacy,0.006
+M01035,Recharge & Bills,0.005
+M01036,Fashion,0.018
+M01037,Food & Dining,0.012
+M01038,Recharge & Bills,0.005
+M01039,Recharge & Bills,0.005
+M01040,Grocery,0.003
+M01041,Grocery,0.003
+M01042,Fashion,0.018
+M01043,Fashion,0.018
+M01044,Fashion,0.018
+M01045,Grocery,0.003
+M01046,Food & Dining,0.012
+M01047,Grocery,0.003
+M01048,Travel,0.016
+M01049,Pharmacy,0.006
+M01050,Food & Dining,0.012
+M01051,Fashion,0.018
+M01052,Grocery,0.003
+M01053,Food & Dining,0.012
+M01054,Grocery,0.003
+M01055,Food & Dining,0.012
+M01056,Fashion,0.018
+M01057,Pharmacy,0.006
+M01058,Grocery,0.003
+M01059,Fuel,0.004
+M01060,Electronics,0.015
+M01061,P2P Transfer,0.0
+M01062,Fashion,0.018
+M01063,Food & Dining,0.012
+M01064,Fashion,0.018
+M01065,Food & Dining,0.012
+M01066,P2P Transfer,0.0
+M01067,Recharge & Bills,0.005
+M01068,Electronics,0.015
+M01069,Grocery,0.003
+M01070,Recharge & Bills,0.005
+M01071,Pharmacy,0.006
+M01072,Fashion,0.018
+M01073,Recharge & Bills,0.005
+M01074,P2P Transfer,0.0
+M01075,Entertainment,0.014
+M01076,Food & Dining,0.012
+M01077,Fuel,0.004
+M01078,Recharge & Bills,0.005
+M01079,Fashion,0.018
+M01080,Food & Dining,0.012
+M01081,Food & Dining,0.012
+M01082,Pharmacy,0.006
+M01083,P2P Transfer,0.0
+M01084,Entertainment,0.014
+M01085,P2P Transfer,0.0
+M01086,Travel,0.016
+M01087,Travel,0.016
+M01088,Travel,0.016
+M01089,Recharge & Bills,0.005
+M01090,Recharge & Bills,0.005
+M01091,Food & Dining,0.012
+M01092,Fashion,0.018
+M01093,Food & Dining,0.012
+M01094,Food & Dining,0.012
+M01095,Fuel,0.004
+M01096,Recharge & Bills,0.005
+M01097,Grocery,0.003
+M01098,Entertainment,0.014
+M01099,Pharmacy,0.006
+M01100,Grocery,0.003
+M01101,Grocery,0.003
+M01102,Food & Dining,0.012
+M01103,Entertainment,0.014
+M01104,Entertainment,0.014
+M01105,Grocery,0.003
+M01106,Travel,0.016
+M01107,Grocery,0.003
+M01108,Recharge & Bills,0.005
+M01109,P2P Transfer,0.0
+M01110,Grocery,0.003
+M01111,Grocery,0.003
+M01112,Recharge & Bills,0.005
+M01113,Fashion,0.018
+M01114,P2P Transfer,0.0
+M01115,P2P Transfer,0.0
+M01116,Grocery,0.003
+M01117,Grocery,0.003
+M01118,Entertainment,0.014
+M01119,Food & Dining,0.012
+M01120,Pharmacy,0.006
+M01121,Fashion,0.018
+M01122,Grocery,0.003
+M01123,Entertainment,0.014
+M01124,Grocery,0.003
+M01125,Recharge & Bills,0.005
+M01126,Fuel,0.004
+M01127,Recharge & Bills,0.005
+M01128,Electronics,0.015
+M01129,Fashion,0.018
+M01130,P2P Transfer,0.0
+M01131,P2P Transfer,0.0
+M01132,Fuel,0.004
+M01133,Grocery,0.003
+M01134,Electronics,0.015
+M01135,P2P Transfer,0.0
+M01136,Food & Dining,0.012
+M01137,Recharge & Bills,0.005
+M01138,Recharge & Bills,0.005
+M01139,Grocery,0.003
+M01140,Fashion,0.018
+M01141,Food & Dining,0.012
+M01142,Travel,0.016
+M01143,Entertainment,0.014
+M01144,Entertainment,0.014
+M01145,Recharge & Bills,0.005
+M01146,Food & Dining,0.012
+M01147,Travel,0.016
+M01148,Entertainment,0.014
+M01149,Recharge & Bills,0.005
+M01150,Pharmacy,0.006
+M01151,Grocery,0.003
+M01152,Pharmacy,0.006
+M01153,Grocery,0.003
+M01154,Grocery,0.003
+M01155,Fuel,0.004
+M01156,Grocery,0.003
+M01157,Grocery,0.003
+M01158,Grocery,0.003
+M01159,Recharge & Bills,0.005
+M01160,Travel,0.016
+M01161,Grocery,0.003
+M01162,Fashion,0.018
+M01163,Entertainment,0.014
+M01164,Grocery,0.003
+M01165,Grocery,0.003
+M01166,Pharmacy,0.006
+M01167,Entertainment,0.014
+M01168,Fuel,0.004
+M01169,Entertainment,0.014
+M01170,Grocery,0.003
+M01171,Recharge & Bills,0.005
+M01172,Travel,0.016
+M01173,Food & Dining,0.012
+M01174,Travel,0.016
+M01175,Recharge & Bills,0.005
+M01176,Travel,0.016
+M01177,Recharge & Bills,0.005
+M01178,Food & Dining,0.012
+M01179,Grocery,0.003
+M01180,Grocery,0.003
+M01181,Travel,0.016
+M01182,Grocery,0.003
+M01183,Grocery,0.003
+M01184,Grocery,0.003
+M01185,Grocery,0.003
+M01186,Entertainment,0.014
+M01187,Recharge & Bills,0.005
+M01188,P2P Transfer,0.0
+M01189,Grocery,0.003
+M01190,Fashion,0.018
+M01191,Recharge & Bills,0.005
+M01192,Recharge & Bills,0.005
+M01193,Pharmacy,0.006
+M01194,P2P Transfer,0.0
+M01195,Pharmacy,0.006
+M01196,Grocery,0.003
+M01197,Food & Dining,0.012
+M01198,Fashion,0.018
+M01199,Food & Dining,0.012
+M01200,Travel,0.016
+M01201,Fuel,0.004
+M01202,Fuel,0.004
+M01203,Entertainment,0.014
+M01204,Electronics,0.015
+M01205,Grocery,0.003
+M01206,Grocery,0.003
+M01207,Fashion,0.018
+M01208,Recharge & Bills,0.005
+M01209,Food & Dining,0.012
+M01210,Recharge & Bills,0.005
+M01211,Travel,0.016
+M01212,Entertainment,0.014
+M01213,Fuel,0.004
+M01214,Recharge & Bills,0.005
+M01215,Food & Dining,0.012
+M01216,Fuel,0.004
+M01217,Food & Dining,0.012
+M01218,Fuel,0.004
+M01219,Fashion,0.018
+M01220,Grocery,0.003
+M01221,Grocery,0.003
+M01222,Grocery,0.003
+M01223,Pharmacy,0.006
+M01224,Fashion,0.018
+M01225,Grocery,0.003
+M01226,Pharmacy,0.006
+M01227,Recharge & Bills,0.005
+M01228,Recharge & Bills,0.005
+M01229,P2P Transfer,0.0
+M01230,Grocery,0.003
+M01231,Grocery,0.003
+M01232,Fuel,0.004
+M01233,Grocery,0.003
+M01234,Fashion,0.018
+M01235,Grocery,0.003
+M01236,Grocery,0.003
+M01237,Grocery,0.003
+M01238,Recharge & Bills,0.005
+M01239,Grocery,0.003
+M01240,Grocery,0.003
+M01241,Pharmacy,0.006
+M01242,Food & Dining,0.012
+M01243,Food & Dining,0.012
+M01244,Grocery,0.003
+M01245,Food & Dining,0.012
+M01246,Food & Dining,0.012
+M01247,Fashion,0.018
+M01248,Grocery,0.003
+M01249,Pharmacy,0.006
+M01250,P2P Transfer,0.0
+M01251,Grocery,0.003
+M01252,Grocery,0.003
+M01253,Grocery,0.003
+M01254,Fashion,0.018
+M01255,Grocery,0.003
+M01256,Entertainment,0.014
+M01257,Travel,0.016
+M01258,Entertainment,0.014
+M01259,Fuel,0.004
+M01260,P2P Transfer,0.0
+M01261,Grocery,0.003
+M01262,Recharge & Bills,0.005
+M01263,Food & Dining,0.012
+M01264,P2P Transfer,0.0
+M01265,Fuel,0.004
+M01266,Entertainment,0.014
+M01267,Grocery,0.003
+M01268,P2P Transfer,0.0
+M01269,Recharge & Bills,0.005
+M01270,Recharge & Bills,0.005
+M01271,P2P Transfer,0.0
+M01272,Recharge & Bills,0.005
+M01273,Recharge & Bills,0.005
+M01274,Fuel,0.004
+M01275,Grocery,0.003
+M01276,Food & Dining,0.012
+M01277,Grocery,0.003
+M01278,Grocery,0.003
+M01279,Pharmacy,0.006
+M01280,Fuel,0.004
+M01281,Food & Dining,0.012
+M01282,Recharge & Bills,0.005
+M01283,Recharge & Bills,0.005
+M01284,Fashion,0.018
+M01285,P2P Transfer,0.0
+M01286,P2P Transfer,0.0
+M01287,Recharge & Bills,0.005
+M01288,Food & Dining,0.012
+M01289,Recharge & Bills,0.005
+M01290,Fuel,0.004
+M01291,Recharge & Bills,0.005
+M01292,Fashion,0.018
+M01293,Fuel,0.004
+M01294,Food & Dining,0.012
+M01295,Food & Dining,0.012
+M01296,Recharge & Bills,0.005
+M01297,Grocery,0.003
+M01298,Grocery,0.003
+M01299,Electronics,0.015
+M01300,Recharge & Bills,0.005
+M01301,Grocery,0.003
+M01302,Fuel,0.004
+M01303,Travel,0.016
+M01304,Food & Dining,0.012
+M01305,Entertainment,0.014
+M01306,P2P Transfer,0.0
+M01307,Fashion,0.018
+M01308,Fashion,0.018
+M01309,Grocery,0.003
+M01310,P2P Transfer,0.0
+M01311,Recharge & Bills,0.005
+M01312,P2P Transfer,0.0
+M01313,Fuel,0.004
+M01314,Grocery,0.003
+M01315,Grocery,0.003
+M01316,Electronics,0.015
+M01317,Fuel,0.004
+M01318,Grocery,0.003
+M01319,Travel,0.016
+M01320,Entertainment,0.014
+M01321,Recharge & Bills,0.005
+M01322,Recharge & Bills,0.005
+M01323,Grocery,0.003
+M01324,Travel,0.016
+M01325,Food & Dining,0.012
+M01326,Pharmacy,0.006
+M01327,Recharge & Bills,0.005
+M01328,Fuel,0.004
+M01329,Food & Dining,0.012
+M01330,Grocery,0.003
+M01331,Travel,0.016
+M01332,Recharge & Bills,0.005
+M01333,Fuel,0.004
+M01334,P2P Transfer,0.0
+M01335,P2P Transfer,0.0
+M01336,Entertainment,0.014
+M01337,Grocery,0.003
+M01338,Fashion,0.018
+M01339,Pharmacy,0.006
+M01340,Recharge & Bills,0.005
+M01341,Grocery,0.003
+M01342,Entertainment,0.014
+M01343,Recharge & Bills,0.005
+M01344,Fuel,0.004
+M01345,P2P Transfer,0.0
+M01346,Fashion,0.018
+M01347,Recharge & Bills,0.005
+M01348,Food & Dining,0.012
+M01349,Recharge & Bills,0.005
+M01350,Grocery,0.003
+M01351,Entertainment,0.014
+M01352,Entertainment,0.014
+M01353,Food & Dining,0.012
+M01354,Food & Dining,0.012
+M01355,Pharmacy,0.006
+M01356,Grocery,0.003
+M01357,Fuel,0.004
+M01358,Recharge & Bills,0.005
+M01359,Electronics,0.015
+M01360,Grocery,0.003
+M01361,Fashion,0.018
+M01362,Recharge & Bills,0.005
+M01363,Fashion,0.018
+M01364,Grocery,0.003
+M01365,Recharge & Bills,0.005
+M01366,Fuel,0.004
+M01367,Grocery,0.003
+M01368,Grocery,0.003
+M01369,Grocery,0.003
+M01370,Food & Dining,0.012
+M01371,Grocery,0.003
+M01372,P2P Transfer,0.0
+M01373,Recharge & Bills,0.005
+M01374,Entertainment,0.014
+M01375,P2P Transfer,0.0
+M01376,Grocery,0.003
+M01377,Fashion,0.018
+M01378,Pharmacy,0.006
+M01379,Fashion,0.018
+M01380,Recharge & Bills,0.005
+M01381,Recharge & Bills,0.005
+M01382,Grocery,0.003
+M01383,Fuel,0.004
+M01384,P2P Transfer,0.0
+M01385,P2P Transfer,0.0
+M01386,Grocery,0.003
+M01387,Electronics,0.015
+M01388,Food & Dining,0.012
+M01389,Pharmacy,0.006
+M01390,Grocery,0.003
+M01391,P2P Transfer,0.0
+M01392,Entertainment,0.014
+M01393,Grocery,0.003
+M01394,Grocery,0.003
+M01395,Entertainment,0.014
+M01396,Grocery,0.003
+M01397,Fuel,0.004
+M01398,Pharmacy,0.006
+M01399,Fuel,0.004
+M01400,Recharge & Bills,0.005
+M01401,Recharge & Bills,0.005
+M01402,Grocery,0.003
+M01403,P2P Transfer,0.0
+M01404,Food & Dining,0.012
+M01405,Grocery,0.003
+M01406,Food & Dining,0.012
+M01407,P2P Transfer,0.0
+M01408,Grocery,0.003
+M01409,Pharmacy,0.006
+M01410,Electronics,0.015
+M01411,Entertainment,0.014
+M01412,P2P Transfer,0.0
+M01413,Entertainment,0.014
+M01414,P2P Transfer,0.0
+M01415,Grocery,0.003
+M01416,Entertainment,0.014
+M01417,Fuel,0.004
+M01418,Fuel,0.004
+M01419,Pharmacy,0.006
+M01420,P2P Transfer,0.0
+M01421,Electronics,0.015
+M01422,Recharge & Bills,0.005
+M01423,Recharge & Bills,0.005
+M01424,Recharge & Bills,0.005
+M01425,Food & Dining,0.012
+M01426,Recharge & Bills,0.005
+M01427,Grocery,0.003
+M01428,Grocery,0.003
+M01429,Travel,0.016
+M01430,Recharge & Bills,0.005
+M01431,P2P Transfer,0.0
+M01432,Fashion,0.018
+M01433,Grocery,0.003
+M01434,Grocery,0.003
+M01435,Grocery,0.003
+M01436,P2P Transfer,0.0
+M01437,Grocery,0.003
+M01438,Fuel,0.004
+M01439,P2P Transfer,0.0
+M01440,P2P Transfer,0.0
+M01441,Food & Dining,0.012
+M01442,Grocery,0.003
+M01443,Grocery,0.003
+M01444,Grocery,0.003
+M01445,Grocery,0.003
+M01446,Fuel,0.004
+M01447,Pharmacy,0.006
+M01448,Fuel,0.004
+M01449,Fashion,0.018
+M01450,Grocery,0.003
+M01451,Entertainment,0.014
+M01452,Fashion,0.018
+M01453,Pharmacy,0.006
+M01454,P2P Transfer,0.0
+M01455,Food & Dining,0.012
+M01456,Grocery,0.003
+M01457,Food & Dining,0.012
+M01458,Recharge & Bills,0.005
+M01459,P2P Transfer,0.0
+M01460,Recharge & Bills,0.005
+M01461,Travel,0.016
+M01462,Fuel,0.004
+M01463,Grocery,0.003
+M01464,Food & Dining,0.012
+M01465,Fashion,0.018
+M01466,Fashion,0.018
+M01467,Recharge & Bills,0.005
+M01468,Food & Dining,0.012
+M01469,Electronics,0.015
+M01470,Grocery,0.003
+M01471,P2P Transfer,0.0
+M01472,Grocery,0.003
+M01473,Grocery,0.003
+M01474,Recharge & Bills,0.005
+M01475,Fuel,0.004
+M01476,Recharge & Bills,0.005
+M01477,Recharge & Bills,0.005
+M01478,P2P Transfer,0.0
+M01479,Recharge & Bills,0.005
+M01480,Recharge & Bills,0.005
+M01481,Recharge & Bills,0.005
+M01482,Grocery,0.003
+M01483,Fashion,0.018
+M01484,Food & Dining,0.012
+M01485,Fashion,0.018
+M01486,Grocery,0.003
+M01487,P2P Transfer,0.0
+M01488,Recharge & Bills,0.005
+M01489,Pharmacy,0.006
+M01490,Recharge & Bills,0.005
+M01491,Grocery,0.003
+M01492,Entertainment,0.014
+M01493,Fashion,0.018
+M01494,Travel,0.016
+M01495,Recharge & Bills,0.005
+M01496,Fashion,0.018
+M01497,Entertainment,0.014
+M01498,Fashion,0.018
+M01499,Food & Dining,0.012
+M01500,Fashion,0.018

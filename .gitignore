@@ -1,0 +1,9 @@
+# Large generated file (~130 MB, over GitHub's 100 MB limit).
+# Rebuild with: python python/01_data_cleaning.py   (reads data/raw/transactions.csv.gz)
+data/processed/transactions_clean.csv
+
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+~$*.xlsx

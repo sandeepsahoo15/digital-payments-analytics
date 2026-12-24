@@ -1,0 +1,10 @@
+table,check,rows_affected,action
+transactions,Missing values (excl. structural blanks),800,device_type=800
+transactions,Duplicate transaction_id,150,dropped
+transactions,Negative amount (sign error),40,absolute value taken
+transactions,"Amount above Rs 2,00,000 limit",23,dropped as invalid
+transactions,Inconsistent payment_method labels,2284,"standardised to ['UPI', 'Card', 'Wallet', 'BNPL']"
+transactions,Inconsistent transaction_status labels,1997,"standardised to ['Success', 'Failed']"
+transactions,Missing device_type,799,filled 'Unknown'
+customers,Missing age_group,60,filled 'Unknown'
+transactions,Statistical outliers (IQR on log amount),11596,"flagged, kept (valid large purchases)"

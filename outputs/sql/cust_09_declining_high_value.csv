@@ -1,0 +1,5 @@
+trend,customers,jun_aug_tpv_inr,sep_nov_tpv_inr,tpv_lost_inr
+Stable or growing,1723,76839899,115001777,-38161878
+Dropped < 50%,1258,66727745,51091227,15636518
+Stopped (0 spend),1074,46432683,0,46432683
+Dropped > 50%,731,36036615,9948721,26087894

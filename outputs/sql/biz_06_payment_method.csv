@@ -1,0 +1,5 @@
+payment_method,attempts,share_of_attempts_pct,tpv_inr,avg_txn_value_inr,failure_rate_pct
+UPI,523431,69.5,605415667,1207,4.16
+Card,119229,15.8,151815366,1344,5.28
+Wallet,75501,10.0,89636348,1233,3.71
+BNPL,35009,4.6,44961562,1334,3.70

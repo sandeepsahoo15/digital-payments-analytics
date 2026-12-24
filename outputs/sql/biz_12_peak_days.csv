@@ -1,0 +1,11 @@
+dimension,bucket,volume_index
+Day of month,Day 1-5 (salary),114.5
+Day of month,Day 6-25,99.5
+Day of month,Day 26-31 (month-end),88.7
+Weekday,Sun,122.8
+Weekday,Sat,116.1
+Weekday,Thu,95.7
+Weekday,Wed,94.9
+Weekday,Tue,93.6
+Weekday,Fri,93.5
+Weekday,Mon,84.1

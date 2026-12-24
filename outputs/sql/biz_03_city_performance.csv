@@ -1,0 +1,27 @@
+city,state,city_tier,active_customers,successful_txns,tpv_inr,avg_txn_value_inr,success_rate_pct,upi_share_pct,rank_in_tier,tpv_share_pct
+Delhi,Delhi,Tier 1,1796,71256,104262097,1463,95.66,61.5,1,11.7
+Mumbai,Maharashtra,Tier 1,1815,68614,104055663,1517,95.79,62.1,2,11.7
+Bengaluru,Karnataka,Tier 1,1676,67949,101884519,1499,95.75,62.2,3,11.4
+Hyderabad,Telangana,Tier 1,1099,43867,65909629,1502,95.83,61.9,4,7.4
+Chennai,Tamil Nadu,Tier 1,899,35444,52206690,1473,95.71,62.2,5,5.9
+Pune,Maharashtra,Tier 1,661,24539,36461101,1486,95.49,62.4,6,4.1
+Kolkata,West Bengal,Tier 1,619,24600,36371866,1479,95.61,61.5,7,4.1
+Jaipur,Rajasthan,Tier 2,960,34187,35909885,1050,95.57,74.0,1,4.0
+Lucknow,Uttar Pradesh,Tier 2,882,31689,34318299,1083,95.70,74.0,2,3.8
+Indore,Madhya Pradesh,Tier 2,750,26284,28929176,1101,95.75,74.3,3,3.2
+Ahmedabad,Gujarat,Tier 1,488,18834,28162386,1495,95.45,62.3,8,3.2
+Patna,Bihar,Tier 2,656,23852,26669229,1118,95.70,73.7,4,3.0
+Bhubaneswar,Odisha,Tier 2,640,23683,25872012,1092,95.79,73.9,5,2.9
+Surat,Gujarat,Tier 2,650,23956,25487655,1064,95.99,74.1,6,2.9
+Coimbatore,Tamil Nadu,Tier 2,579,21315,22490208,1055,95.51,73.9,7,2.5
+Kochi,Kerala,Tier 2,545,19673,21088233,1072,95.76,73.8,8,2.4
+Nagpur,Maharashtra,Tier 2,472,17518,19420718,1109,95.74,75.1,9,2.2
+Chandigarh,Chandigarh,Tier 2,451,15710,16946683,1079,95.60,74.2,10,1.9
+Varanasi,Uttar Pradesh,Tier 3,556,20582,16897107,821,95.72,82.0,1,1.9
+Guntur,Andhra Pradesh,Tier 3,445,16180,13238204,818,95.86,81.6,2,1.5
+Cuttack,Odisha,Tier 3,434,15368,13046876,849,96.27,82.2,3,1.5
+Siliguri,West Bengal,Tier 3,414,15516,12909206,832,95.77,82.0,4,1.4
+Udaipur,Rajasthan,Tier 3,430,15349,12533208,817,95.84,81.9,5,1.4
+Gorakhpur,Uttar Pradesh,Tier 3,390,14922,12470873,836,95.86,82.1,6,1.4
+Mysuru,Karnataka,Tier 3,416,15509,12280743,792,95.82,81.9,7,1.4
+Jalandhar,Punjab,Tier 3,422,14580,12006674,824,95.48,81.7,8,1.3

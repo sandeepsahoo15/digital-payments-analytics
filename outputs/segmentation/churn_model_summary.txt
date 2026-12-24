@@ -1,0 +1,28 @@
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:                churned   No. Observations:                 7203
+Model:                          Logit   Df Residuals:                     7190
+Method:                           MLE   Df Model:                           12
+Date:                Wed, 16 Dec 2026   Pseudo R-squ.:                  0.3052
+Time:                        19:06:25   Log-Likelihood:                -3436.5
+converged:                       True   LL-Null:                       -4946.1
+Covariance Type:            nonrobust   LLR p-value:                     0.000
+=====================================================================================================================================
+                                                                        coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                             4.6335      0.465      9.971      0.000       3.723       5.544
+C(acquisition_channel, Treatment('Organic'))[T.Cashback Campaign]     1.2847      0.123     10.449      0.000       1.044       1.526
+C(acquisition_channel, Treatment('Organic'))[T.Paid Social]           0.0293      0.092      0.319      0.750      -0.151       0.209
+C(acquisition_channel, Treatment('Organic'))[T.Referral]             -0.0832      0.091     -0.918      0.359      -0.261       0.094
+C(acquisition_channel, Treatment('Organic'))[T.Search Ads]            0.1889      0.102      1.850      0.064      -0.011       0.389
+C(city_tier)[T.Tier 2]                                               -0.1169      0.069     -1.682      0.093      -0.253       0.019
+C(city_tier)[T.Tier 3]                                               -0.1913      0.090     -2.119      0.034      -0.368      -0.014
+C(kyc_status)[T.Min KYC]                                              0.4132      0.065      6.380      0.000       0.286       0.540
+log_attempts                                                         -1.5256      0.072    -21.328      0.000      -1.666      -1.385
+fail_rate_10pp                                                        0.6284      0.059     10.586      0.000       0.512       0.745
+log_ticket                                                           -0.1720      0.061     -2.821      0.005      -0.292      -0.053
+categories                                                            0.0266      0.026      1.009      0.313      -0.025       0.078
+got_cashback                                                          0.4369      0.110      3.955      0.000       0.220       0.653
+=====================================================================================================================================
+
+n=10,291  churn rate=44.3%  hold-out AUC=0.829

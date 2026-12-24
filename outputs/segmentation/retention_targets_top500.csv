@@ -1,0 +1,501 @@
+customer_id,segment,acquisition_channel,city,monetary,fails,churn_prob,value_at_risk
+C003240,High-value,Cashback Campaign,Delhi,395005.38,1,0.478,188628.756
+C001573,High-value,Organic,Bengaluru,521348.24,10,0.269,140436.487
+C010843,High-value,Cashback Campaign,Chennai,368187.98,7,0.335,123240.005
+C010356,High-value,Cashback Campaign,Bengaluru,199279.88,0,0.596,118814.129
+C001051,High-value,Referral,Mumbai,311363.37,1,0.381,118518.993
+C008483,High-value,Cashback Campaign,Indore,172897.4,6,0.677,117058.603
+C004567,High-value,Cashback Campaign,Bengaluru,190327.0,8,0.609,115877.532
+C009000,At-risk,Cashback Campaign,Ahmedabad,172632.47,3,0.607,104701.992
+C000473,High-value,Organic,Kolkata,685089.22,4,0.153,104547.799
+C008876,At-risk,Cashback Campaign,Ahmedabad,249382.75,1,0.418,104137.58
+C007363,At-risk,Cashback Campaign,Chennai,151748.92,4,0.673,102082.091
+C002036,High-value,Paid Social,Hyderabad,573431.13,1,0.177,101237.427
+C007399,High-value,Cashback Campaign,Delhi,347960.34,1,0.28,97458.793
+C005179,High-value,Cashback Campaign,Mumbai,205636.79,0,0.46,94679.625
+C007113,High-value,Cashback Campaign,Patna,186895.62,5,0.506,94511.482
+C007714,High-value,Cashback Campaign,Hyderabad,337050.5,2,0.28,94468.215
+C010500,High-value,Cashback Campaign,Delhi,175575.38,1,0.536,94171.659
+C009667,High-value,Cashback Campaign,Ahmedabad,328920.85,3,0.282,92841.183
+C001443,High-value,Organic,Bengaluru,493152.51,3,0.186,91902.82
+C003626,High-value,Cashback Campaign,Jaipur,247329.16,0,0.371,91636.147
+C005233,At-risk,Cashback Campaign,Bhubaneswar,149047.54,2,0.61,90864.07
+C004089,High-value,Cashback Campaign,Pune,209028.07,1,0.434,90711.273
+C003899,High-value,Cashback Campaign,Bengaluru,243975.16,2,0.372,90664.933
+C004828,At-risk,Cashback Campaign,Chennai,132043.78,1,0.685,90435.142
+C002846,High-value,Organic,Bengaluru,397159.21,4,0.226,89782.775
+C007755,High-value,Cashback Campaign,Delhi,171971.46,1,0.506,87036.43
+C009431,High-value,Cashback Campaign,Nagpur,153630.63,2,0.56,86070.452
+C005161,At-risk,Cashback Campaign,Hyderabad,139270.29,1,0.618,86000.023
+C005125,At-risk,Cashback Campaign,Hyderabad,128943.52,4,0.665,85748.519
+C007484,High-value,Cashback Campaign,Mumbai,114049.67,2,0.748,85274.416
+C009748,At-risk,Cashback Campaign,Coimbatore,174738.29,8,0.479,83738.672
+C005793,High-value,Cashback Campaign,Jaipur,356372.37,2,0.235,83579.708
+C005745,High-value,Cashback Campaign,Chennai,346202.63,0,0.239,82893.817
+C004271,High-value,Organic,Bengaluru,406244.69,3,0.203,82502.111
+C002729,High-value,Organic,Mumbai,235352.57,0,0.348,82020.064
+C000957,High-value,Referral,Kolkata,386785.21,2,0.21,81260.046
+C003484,High-value,Cashback Campaign,Patna,131762.52,1,0.615,81081.72
+C005762,High-value,Cashback Campaign,Delhi,121905.04,2,0.658,80168.262
+C000961,High-value,Organic,Delhi,223519.8,2,0.354,79082.84
+C000936,High-value,Organic,Surat,136159.59,1,0.579,78903.703
+C010428,At-risk,Cashback Campaign,Bengaluru,254251.78,1,0.306,77748.281
+C005595,At-risk,Cashback Campaign,Mumbai,121656.04,3,0.638,77599.452
+C004751,High-value,Cashback Campaign,Kolkata,115263.2,5,0.667,76935.412
+C003304,At-risk,Cashback Campaign,Kochi,115202.52,2,0.664,76444.303
+C007126,At-risk,Cashback Campaign,Chennai,251239.18,2,0.304,76358.355
+C008264,At-risk,Cashback Campaign,Mumbai,163770.42,2,0.464,75934.1
+C006716,High-value,Cashback Campaign,Hyderabad,240292.67,4,0.316,75908.639
+C008418,High-value,Cashback Campaign,Chandigarh,93248.61,4,0.812,75731.942
+C007539,At-risk,Cashback Campaign,Chennai,103441.27,1,0.73,75532.718
+C006811,At-risk,Cashback Campaign,Kolkata,102357.63,0,0.725,74249.216
+C006671,High-value,Cashback Campaign,Hyderabad,210309.66,3,0.352,74033.242
+C003511,High-value,Cashback Campaign,Bhubaneswar,181154.15,1,0.407,73746.309
+C006365,High-value,Cashback Campaign,Bhubaneswar,174368.73,2,0.42,73157.959
+C007114,High-value,Cashback Campaign,Bengaluru,81807.52,4,0.891,72890.238
+C004253,High-value,Organic,Delhi,308013.94,3,0.236,72539.544
+C008574,At-risk,Cashback Campaign,Bengaluru,102256.07,5,0.707,72255.304
+C009743,High-value,Cashback Campaign,Mumbai,216521.51,2,0.333,72026.687
+C007491,High-value,Cashback Campaign,Kolkata,94339.09,1,0.763,72014.127
+C004464,At-risk,Cashback Campaign,Pune,113260.68,1,0.635,71892.815
+C002074,High-value,Organic,Ahmedabad,120674.62,1,0.594,71731.144
+C008720,At-risk,Cashback Campaign,Hyderabad,120101.38,0,0.595,71519.049
+C003374,High-value,Cashback Campaign,Jaipur,129388.32,0,0.551,71234.19
+C003390,High-value,Cashback Campaign,Kolkata,173234.26,2,0.409,70814.296
+C008951,At-risk,Cashback Campaign,Mumbai,132036.73,0,0.535,70633.289
+C009126,High-value,Cashback Campaign,Mumbai,137653.32,0,0.51,70183.193
+C000463,High-value,Referral,Hyderabad,292255.74,2,0.24,70155.933
+C013633,High-value,Search Ads,Bengaluru,411634.76,1,0.169,69702.269
+C004051,At-risk,Cashback Campaign,Chennai,113503.6,3,0.614,69701.265
+C006053,High-value,Cashback Campaign,Indore,112835.35,0,0.613,69143.757
+C006505,High-value,Search Ads,Hyderabad,328850.82,2,0.21,68927.751
+C010871,High-value,Cashback Campaign,Chandigarh,98497.38,2,0.696,68533.696
+C001998,High-value,Organic,Mumbai,231025.07,2,0.291,67244.758
+C005271,High-value,Cashback Campaign,Mumbai,115485.7,3,0.582,67178.277
+C007712,High-value,Organic,Hyderabad,371061.37,5,0.18,66771.689
+C002117,High-value,Organic,Bengaluru,490819.11,5,0.136,66720.48
+C009205,High-value,Cashback Campaign,Kolkata,137687.22,5,0.482,66346.479
+C001314,High-value,Search Ads,Chennai,170999.16,1,0.387,66238.699
+C010342,High-value,Cashback Campaign,Pune,131440.32,1,0.504,66207.44
+C005362,High-value,Search Ads,Chennai,147564.59,2,0.445,65684.056
+C009616,At-risk,Cashback Campaign,Hyderabad,79780.61,2,0.819,65328.019
+C005309,High-value,Cashback Campaign,Bengaluru,99346.71,0,0.655,65067.987
+C011107,High-value,Cashback Campaign,Mumbai,100915.27,2,0.643,64875.438
+C000932,High-value,Referral,Kolkata,427051.53,1,0.152,64868.698
+C004687,High-value,Organic,Mumbai,187544.16,1,0.345,64714.011
+C003965,High-value,Cashback Campaign,Coimbatore,111999.83,4,0.577,64675.636
+C002143,At-risk,Organic,Kolkata,143372.17,1,0.451,64669.173
+C000683,High-value,Referral,Pune,170344.29,0,0.378,64395.012
+C001549,High-value,Organic,Mumbai,429189.1,2,0.15,64228.167
+C006717,High-value,Search Ads,Delhi,122439.01,1,0.525,64226.59
+C008255,High-value,Cashback Campaign,Delhi,112227.98,1,0.571,64103.986
+C000109,High-value,Organic,Ahmedabad,206558.04,3,0.31,64082.652
+C000122,High-value,Referral,Delhi,259751.03,0,0.247,64055.779
+C013766,High-value,Referral,Mumbai,130369.03,3,0.49,63908.702
+C010018,High-value,Cashback Campaign,Pune,208233.1,1,0.307,63855.421
+C003168,High-value,Cashback Campaign,Siliguri,122566.13,1,0.519,63657.085
+C006812,High-value,Organic,Hyderabad,444662.48,3,0.143,63465.498
+C013220,Frequent,Organic,Kolkata,82270.51,1,0.763,62809.759
+C005520,High-value,Referral,Bengaluru,256162.47,3,0.244,62607.058
+C001496,High-value,Search Ads,Bengaluru,369806.97,3,0.169,62487.371
+C001462,High-value,Referral,Delhi,250571.24,4,0.247,62005.759
+C012210,High-value,Paid Social,Hyderabad,76068.12,1,0.813,61880.968
+C010560,High-value,Cashback Campaign,Delhi,94891.06,2,0.65,61667.553
+C009172,At-risk,Cashback Campaign,Chennai,116270.74,0,0.529,61452.87
+C004407,High-value,Cashback Campaign,Kolkata,96327.16,2,0.638,61420.767
+C008617,High-value,Cashback Campaign,Coimbatore,100793.31,2,0.609,61388.015
+C003163,High-value,Cashback Campaign,Kochi,73021.32,1,0.84,61364.518
+C010544,High-value,Paid Social,Delhi,118076.56,2,0.516,60962.352
+C000762,High-value,Organic,Coimbatore,186496.78,4,0.325,60634.218
+C002439,High-value,Search Ads,Delhi,377849.86,4,0.16,60587.785
+C011605,High-value,Search Ads,Bengaluru,104963.56,0,0.577,60553.307
+C000101,High-value,Organic,Delhi,193089.82,1,0.313,60467.431
+C005255,High-value,Cashback Campaign,Surat,143571.59,0,0.421,60379.881
+C000937,High-value,Referral,Chennai,372348.61,1,0.162,60323.787
+C006179,High-value,Cashback Campaign,Bengaluru,90835.05,4,0.664,60290.061
+C000489,High-value,Paid Social,Bhubaneswar,84812.92,1,0.708,60082.969
+C005513,High-value,Cashback Campaign,Delhi,75485.12,3,0.792,59779.617
+C008167,High-value,Paid Social,Hyderabad,249381.19,2,0.239,59660.022
+C000343,High-value,Referral,Bengaluru,162642.15,2,0.366,59605.909
+C004535,High-value,Cashback Campaign,Kochi,99092.94,2,0.601,59551.622
+C010182,High-value,Cashback Campaign,Chennai,92238.12,1,0.645,59525.204
+C009420,High-value,Organic,Mumbai,306749.65,1,0.193,59273.915
+C011101,High-value,Cashback Campaign,Surat,147257.53,0,0.402,59149.06
+C004378,At-risk,Cashback Campaign,Bengaluru,80017.49,0,0.738,59053.651
+C000342,High-value,Paid Social,Hyderabad,156839.83,0,0.376,59031.41
+C004637,High-value,Cashback Campaign,Hyderabad,194097.01,2,0.303,58752.805
+C006510,High-value,Cashback Campaign,Hyderabad,80519.24,0,0.729,58734.092
+C004672,High-value,Organic,Pune,188527.6,3,0.311,58621.687
+C006160,High-value,Referral,Delhi,110922.24,0,0.528,58608.268
+C000643,High-value,Organic,Hyderabad,248123.61,2,0.236,58512.914
+C005171,High-value,Referral,Delhi,84540.05,1,0.691,58453.33
+C005142,High-value,Referral,Mumbai,102463.12,1,0.57,58368.993
+C010333,High-value,Referral,Indore,199597.67,6,0.292,58311.815
+C005582,High-value,Cashback Campaign,Udaipur,112769.58,6,0.516,58180.334
+C006310,At-risk,Cashback Campaign,Delhi,78697.43,1,0.737,57996.683
+C000848,High-value,Organic,Hyderabad,338734.94,1,0.169,57252.9
+C000099,High-value,Organic,Kolkata,261062.41,2,0.218,56937.889
+C004096,High-value,Cashback Campaign,Pune,104127.15,1,0.545,56777.018
+C006257,High-value,Cashback Campaign,Chandigarh,105365.19,0,0.538,56725.232
+C004141,High-value,Cashback Campaign,Coimbatore,109171.63,3,0.519,56706.018
+C007091,Frequent,Cashback Campaign,Ahmedabad,66095.2,0,0.858,56686.908
+C001411,High-value,Search Ads,Chennai,311828.88,4,0.181,56575.031
+C009520,High-value,Cashback Campaign,Coimbatore,127459.36,2,0.443,56437.024
+C008968,High-value,Organic,Chennai,112657.41,1,0.499,56263.344
+C005071,High-value,Cashback Campaign,Ahmedabad,243148.17,3,0.231,56161.417
+C002589,High-value,Organic,Mumbai,184808.33,1,0.303,56011.14
+C002256,High-value,Paid Social,Ahmedabad,189888.88,1,0.293,55657.475
+C004297,At-risk,Cashback Campaign,Surat,87924.6,1,0.629,55305.153
+C000986,High-value,Organic,Delhi,197177.51,1,0.28,55118.052
+C013262,High-value,Organic,Bengaluru,66808.89,2,0.824,55018.305
+C007383,High-value,Cashback Campaign,Chennai,130136.18,0,0.423,54990.792
+C005738,At-risk,Cashback Campaign,Hyderabad,77478.13,1,0.708,54879.471
+C007672,High-value,Cashback Campaign,Bengaluru,170292.42,5,0.322,54831.772
+C001376,High-value,Search Ads,Cuttack,117756.07,4,0.465,54758.069
+C005355,At-risk,Cashback Campaign,Kolkata,86585.46,0,0.63,54583.79
+C001081,High-value,Organic,Kolkata,212764.57,2,0.256,54564.433
+C003269,High-value,Cashback Campaign,Delhi,87362.27,3,0.623,54389.409
+C005669,High-value,Paid Social,Delhi,322811.57,2,0.168,54388.27
+C007305,At-risk,Cashback Campaign,Mumbai,127117.42,0,0.428,54354.916
+C002317,High-value,Organic,Hyderabad,486304.0,3,0.112,54296.377
+C006641,High-value,Cashback Campaign,Coimbatore,142796.51,2,0.38,54209.948
+C007377,High-value,Referral,Delhi,224809.95,2,0.241,54146.89
+C007982,High-value,Organic,Chennai,282901.2,5,0.191,54062.44
+C009636,High-value,Cashback Campaign,Delhi,154349.59,4,0.35,54060.217
+C004171,High-value,Cashback Campaign,Chennai,117670.08,0,0.459,54017.015
+C002406,At-risk,Referral,Bengaluru,203281.56,3,0.265,53917.153
+C004452,High-value,Organic,Hyderabad,276806.69,4,0.195,53861.458
+C008315,High-value,Cashback Campaign,Kochi,110545.76,0,0.486,53705.825
+C012725,High-value,Referral,Mumbai,145946.6,1,0.367,53591.656
+C001216,High-value,Organic,Bengaluru,465792.83,1,0.115,53375.476
+C008859,High-value,Cashback Campaign,Bhubaneswar,84949.68,0,0.628,53362.887
+C006967,High-value,Cashback Campaign,Jalandhar,182592.54,5,0.292,53361.273
+C009525,High-value,Cashback Campaign,Delhi,99410.7,0,0.535,53148.886
+C003267,At-risk,Cashback Campaign,Mumbai,79346.63,2,0.67,53129.045
+C008208,At-risk,Cashback Campaign,Cuttack,84516.7,2,0.626,52934.734
+C002804,High-value,Search Ads,Mumbai,222617.45,1,0.238,52896.138
+C009692,High-value,Cashback Campaign,Jaipur,88981.99,2,0.594,52860.195
+C006119,High-value,Cashback Campaign,Bengaluru,120974.69,1,0.437,52842.92
+C008856,High-value,Cashback Campaign,Chennai,82850.35,2,0.638,52828.979
+C000214,At-risk,Referral,Chennai,168830.24,3,0.313,52821.245
+C000460,High-value,Organic,Bengaluru,107856.13,0,0.489,52774.199
+C012693,High-value,Organic,Ahmedabad,311767.36,2,0.169,52742.303
+C002683,High-value,Referral,Bengaluru,199507.73,1,0.264,52684.433
+C002989,High-value,Organic,Bengaluru,347970.85,2,0.151,52670.504
+C013449,High-value,Referral,Delhi,108434.64,1,0.486,52662.393
+C010477,High-value,Search Ads,Mumbai,113717.01,4,0.463,52649.184
+C008712,At-risk,Cashback Campaign,Bengaluru,89859.28,0,0.586,52642.366
+C013303,High-value,Paid Social,Delhi,129017.66,1,0.407,52549.151
+C000826,High-value,Organic,Nagpur,142786.91,2,0.367,52333.722
+C002440,High-value,Referral,Bengaluru,135187.76,4,0.387,52329.636
+C009199,High-value,Cashback Campaign,Delhi,122107.08,3,0.424,51761.752
+C013822,High-value,Organic,Bengaluru,210422.56,1,0.246,51684.159
+C004775,High-value,Search Ads,Delhi,186497.87,3,0.277,51641.186
+C013743,High-value,Organic,Bengaluru,70636.97,2,0.729,51463.752
+C000896,High-value,Organic,Kolkata,338492.74,0,0.152,51421.803
+C006000,High-value,Cashback Campaign,Hyderabad,74758.4,1,0.686,51319.235
+C007234,High-value,Cashback Campaign,Pune,88650.61,1,0.579,51314.692
+C001049,At-risk,Referral,Delhi,126552.57,3,0.404,51132.781
+C009654,High-value,Cashback Campaign,Indore,71160.17,0,0.718,51100.271
+C005989,High-value,Cashback Campaign,Hyderabad,69983.87,1,0.73,51070.621
+C002664,High-value,Referral,Mumbai,198664.63,2,0.257,51062.162
+C004870,High-value,Cashback Campaign,Chandigarh,167148.03,1,0.305,51031.88
+C007979,High-value,Cashback Campaign,Lucknow,99009.14,1,0.515,50987.925
+C009109,High-value,Cashback Campaign,Jaipur,226746.22,0,0.225,50930.504
+C002583,High-value,Organic,Delhi,312157.61,4,0.163,50902.973
+C004969,High-value,Cashback Campaign,Ahmedabad,133056.52,2,0.382,50796.384
+C013662,High-value,Referral,Mumbai,316163.26,2,0.161,50782.053
+C008675,At-risk,Cashback Campaign,Bengaluru,66586.52,1,0.761,50679.746
+C002405,High-value,Organic,Pune,127360.13,3,0.398,50674.127
+C004953,High-value,Cashback Campaign,Mysuru,185300.29,5,0.273,50635.648
+C004785,High-value,Cashback Campaign,Kolkata,114182.89,0,0.443,50624.31
+C000680,High-value,Referral,Kolkata,149232.76,2,0.339,50579.588
+C004552,High-value,Cashback Campaign,Mumbai,71390.69,0,0.708,50572.733
+C002000,High-value,Paid Social,Ahmedabad,183530.97,3,0.275,50558.714
+C009797,High-value,Cashback Campaign,Surat,137555.43,3,0.367,50541.219
+C009004,High-value,Cashback Campaign,Kolkata,100829.6,9,0.501,50504.097
+C000131,High-value,Referral,Hyderabad,293068.06,4,0.172,50431.232
+C007459,At-risk,Cashback Campaign,Jaipur,83334.31,0,0.604,50330.599
+C010372,At-risk,Cashback Campaign,Chennai,94989.49,1,0.529,50290.463
+C011792,High-value,Organic,Mumbai,144268.94,1,0.349,50289.999
+C004095,High-value,Cashback Campaign,Nagpur,74224.49,1,0.677,50217.905
+C003941,At-risk,Cashback Campaign,Delhi,118936.19,1,0.421,50110.972
+C000238,High-value,Search Ads,Chennai,255153.95,1,0.196,50051.633
+C002559,High-value,Referral,Chennai,179410.41,0,0.278,49917.081
+C011733,High-value,Search Ads,Indore,61356.3,1,0.813,49865.984
+C010169,High-value,Search Ads,Kolkata,122198.0,1,0.408,49838.239
+C002199,High-value,Paid Social,Mumbai,343009.78,0,0.145,49788.375
+C001046,High-value,Organic,Delhi,206823.68,2,0.24,49727.99
+C000716,High-value,Organic,Ahmedabad,111042.99,1,0.448,49697.838
+C005289,High-value,Cashback Campaign,Mumbai,91875.32,1,0.541,49695.104
+C002612,High-value,Paid Social,Delhi,177681.58,6,0.279,49575.405
+C000295,High-value,Referral,Delhi,237337.16,1,0.208,49472.306
+C003507,At-risk,Cashback Campaign,Kolkata,72215.8,0,0.684,49398.732
+C001391,High-value,Referral,Chennai,182070.04,3,0.271,49381.949
+C001389,High-value,Search Ads,Mumbai,253797.07,2,0.194,49226.049
+C006873,High-value,Cashback Campaign,Chennai,94639.71,2,0.519,49134.479
+C006532,High-value,Cashback Campaign,Chennai,70359.22,1,0.698,49100.842
+C001110,High-value,Organic,Ahmedabad,241383.6,1,0.203,48994.082
+C006424,High-value,Referral,Pune,195585.61,1,0.25,48818.166
+C003263,At-risk,Cashback Campaign,Mumbai,62800.45,1,0.777,48810.52
+C004871,At-risk,Cashback Campaign,Bengaluru,83139.71,2,0.587,48802.064
+C001033,High-value,Search Ads,Chandigarh,162755.03,1,0.3,48747.831
+C004445,High-value,Search Ads,Mumbai,80404.6,2,0.606,48700.614
+C004044,High-value,Cashback Campaign,Chennai,83393.34,0,0.583,48602.242
+C007604,High-value,Paid Social,Mumbai,102063.19,4,0.476,48570.461
+C010611,High-value,Cashback Campaign,Patna,89592.25,3,0.542,48547.34
+C002879,High-value,Search Ads,Mumbai,333685.79,0,0.145,48527.979
+C007814,At-risk,Cashback Campaign,Bhubaneswar,150695.57,0,0.321,48436.979
+C004568,High-value,Referral,Mumbai,594942.64,3,0.081,48320.398
+C003606,At-risk,Organic,Delhi,384184.37,6,0.126,48300.892
+C001054,High-value,Paid Social,Nagpur,127968.16,2,0.377,48262.195
+C001095,High-value,Paid Social,Hyderabad,294362.28,0,0.164,48191.936
+C002030,High-value,Referral,Delhi,129389.9,3,0.37,47909.835
+C010292,At-risk,Cashback Campaign,Chennai,78931.35,2,0.607,47885.906
+C013858,High-value,Organic,Indore,96171.82,1,0.496,47658.598
+C013931,Frequent,Paid Social,Chandigarh,49640.5,3,0.958,47555.024
+C013158,High-value,Referral,Indore,83333.19,3,0.569,47435.517
+C007333,High-value,Cashback Campaign,Hyderabad,61196.29,2,0.772,47258.634
+C001721,High-value,Organic,Bengaluru,176143.91,3,0.267,47069.143
+C000947,High-value,Organic,Bengaluru,247621.18,7,0.19,47015.402
+C001331,High-value,Organic,Bengaluru,183349.56,0,0.256,47005.795
+C002972,High-value,Referral,Bengaluru,166233.37,3,0.282,46901.601
+C002932,High-value,Search Ads,Delhi,492036.75,2,0.095,46865.625
+C007286,High-value,Cashback Campaign,Bengaluru,120151.66,4,0.39,46853.365
+C005732,High-value,Cashback Campaign,Hyderabad,175617.03,1,0.267,46837.118
+C013694,High-value,Organic,Delhi,97695.97,0,0.479,46835.836
+C003713,High-value,Cashback Campaign,Mumbai,77973.74,1,0.601,46830.045
+C009168,High-value,Cashback Campaign,Delhi,99771.27,0,0.469,46817.906
+C001229,At-risk,Referral,Bengaluru,417997.31,3,0.112,46730.541
+C013683,High-value,Organic,Mumbai,209459.09,1,0.223,46675.894
+C003302,At-risk,Cashback Campaign,Mumbai,68032.38,3,0.685,46628.874
+C007518,High-value,Paid Social,Bengaluru,260194.23,0,0.179,46614.383
+C002287,High-value,Organic,Mumbai,254441.45,2,0.183,46609.736
+C001088,High-value,Paid Social,Mumbai,291948.26,2,0.159,46452.744
+C005183,High-value,Organic,Ahmedabad,472341.16,10,0.098,46414.191
+C002208,High-value,Referral,Chennai,280002.42,3,0.166,46359.043
+C012972,High-value,Paid Social,Mumbai,198199.22,3,0.234,46302.698
+C001494,High-value,Paid Social,Mumbai,165545.94,0,0.279,46231.221
+C002896,At-risk,Organic,Jaipur,94340.05,1,0.49,46229.125
+C000915,At-risk,Paid Social,Pune,147256.54,0,0.314,46228.968
+C005749,High-value,Cashback Campaign,Patna,128590.96,1,0.359,46208.448
+C003286,High-value,Search Ads,Pune,155135.88,0,0.298,46199.075
+C006089,High-value,Paid Social,Delhi,97884.21,4,0.472,46189.445
+C001069,High-value,Organic,Delhi,141156.32,2,0.327,46137.425
+C000377,High-value,Organic,Bengaluru,100256.47,0,0.46,46105.377
+C010007,At-risk,Cashback Campaign,Ahmedabad,76680.43,0,0.601,46050.296
+C002403,High-value,Search Ads,Mumbai,338584.88,3,0.136,46031.974
+C003196,At-risk,Cashback Campaign,Jalandhar,90110.05,4,0.51,45987.465
+C000755,At-risk,Organic,Mumbai,292004.71,2,0.157,45930.92
+C010357,At-risk,Cashback Campaign,Delhi,69348.23,0,0.661,45827.892
+C001091,High-value,Organic,Chandigarh,244738.2,3,0.187,45800.964
+C003572,High-value,Cashback Campaign,Mumbai,119947.22,2,0.381,45749.664
+C013637,High-value,Organic,Delhi,90462.29,1,0.505,45712.678
+C003970,High-value,Search Ads,Bengaluru,415665.12,2,0.11,45689.678
+C005046,At-risk,Cashback Campaign,Jalandhar,74614.31,0,0.612,45664.849
+C002889,High-value,Search Ads,Mumbai,304959.0,1,0.15,45649.392
+C004342,High-value,Search Ads,Bengaluru,185457.45,4,0.246,45641.939
+C001450,High-value,Search Ads,Pune,77823.26,0,0.586,45620.944
+C005892,At-risk,Cashback Campaign,Pune,63868.69,3,0.713,45564.84
+C013537,High-value,Paid Social,Bengaluru,144087.22,0,0.316,45554.669
+C000340,High-value,Organic,Bengaluru,1281360.84,5,0.036,45508.795
+C009656,High-value,Cashback Campaign,Cuttack,67014.77,1,0.678,45469.441
+C009617,High-value,Cashback Campaign,Delhi,117397.37,1,0.386,45313.388
+C000095,High-value,Organic,Mumbai,241897.78,1,0.187,45298.765
+C007634,High-value,Organic,Mumbai,127820.92,2,0.354,45285.818
+C008028,At-risk,Cashback Campaign,Mumbai,104879.14,2,0.43,45127.997
+C005681,At-risk,Cashback Campaign,Lucknow,71951.82,6,0.626,45071.415
+C004668,High-value,Cashback Campaign,Ahmedabad,75344.76,2,0.598,45043.496
+C000414,High-value,Search Ads,Hyderabad,180555.83,0,0.249,44893.255
+C013645,At-risk,Referral,Mumbai,88489.27,0,0.507,44846.746
+C005353,At-risk,Cashback Campaign,Mumbai,98912.71,0,0.453,44810.415
+C000525,High-value,Organic,Hyderabad,185332.48,0,0.242,44800.46
+C006850,High-value,Cashback Campaign,Bhubaneswar,184584.01,3,0.243,44770.778
+C004300,High-value,Cashback Campaign,Hyderabad,75940.63,0,0.589,44731.778
+C004266,High-value,Cashback Campaign,Delhi,62342.62,1,0.717,44687.689
+C005890,At-risk,Cashback Campaign,Bengaluru,77472.3,1,0.577,44680.96
+C000591,High-value,Organic,Pune,525601.66,4,0.085,44680.016
+C009331,High-value,Cashback Campaign,Hyderabad,75930.99,2,0.587,44585.051
+C003688,High-value,Referral,Bengaluru,160632.56,1,0.277,44538.871
+C009719,High-value,Search Ads,Bengaluru,138584.31,1,0.321,44434.051
+C004263,High-value,Cashback Campaign,Chandigarh,279789.78,6,0.159,44425.214
+C004902,High-value,Organic,Bengaluru,193620.37,1,0.229,44267.669
+C011610,High-value,Organic,Mumbai,121933.7,3,0.362,44119.393
+C006002,High-value,Cashback Campaign,Lucknow,78573.31,1,0.561,44090.609
+C013435,High-value,Referral,Pune,82273.21,3,0.535,44042.243
+C007348,High-value,Paid Social,Patna,180707.7,4,0.243,43997.074
+C007895,High-value,Organic,Hyderabad,508771.21,4,0.086,43940.031
+C002963,High-value,Paid Social,Hyderabad,219098.03,1,0.2,43851.332
+C003195,High-value,Paid Social,Coimbatore,193814.0,1,0.226,43849.914
+C002019,High-value,Organic,Kolkata,196177.07,0,0.223,43796.755
+C006110,At-risk,Cashback Campaign,Lucknow,58067.61,1,0.754,43776.901
+C004046,At-risk,Search Ads,Bengaluru,263828.79,0,0.166,43744.169
+C009200,At-risk,Cashback Campaign,Ahmedabad,128190.31,2,0.34,43625.796
+C010791,At-risk,Cashback Campaign,Jaipur,159492.98,1,0.273,43572.419
+C000834,High-value,Organic,Jaipur,73150.16,2,0.594,43479.306
+C008005,High-value,Cashback Campaign,Bengaluru,70545.1,4,0.616,43442.773
+C003479,High-value,Paid Social,Delhi,359792.63,0,0.12,43321.742
+C011839,High-value,Paid Social,Bengaluru,210374.91,0,0.206,43290.368
+C005396,At-risk,Paid Social,Kolkata,283789.93,2,0.153,43286.887
+C001227,High-value,Search Ads,Guntur,197857.56,2,0.219,43263.794
+C008904,High-value,Paid Social,Indore,90921.59,2,0.475,43212.359
+C006666,Frequent,Cashback Campaign,Hyderabad,47904.06,1,0.902,43195.147
+C001170,High-value,Search Ads,Mumbai,59523.4,2,0.725,43147.308
+C010607,High-value,Cashback Campaign,Mumbai,56529.58,1,0.762,43061.427
+C007868,High-value,Cashback Campaign,Surat,198255.85,1,0.217,43059.526
+C000560,High-value,Organic,Pune,244704.53,1,0.176,43009.722
+C007765,At-risk,Cashback Campaign,Nagpur,73681.34,1,0.583,42962.789
+C011175,High-value,Cashback Campaign,Guntur,91611.38,1,0.468,42896.197
+C002576,High-value,Organic,Pune,498649.5,6,0.086,42880.306
+C001423,At-risk,Search Ads,Mumbai,111343.2,5,0.385,42878.834
+C001880,High-value,Organic,Kolkata,107214.03,2,0.399,42825.284
+C002790,High-value,Organic,Bengaluru,129042.43,4,0.332,42795.106
+C005620,High-value,Paid Social,Bengaluru,58750.37,1,0.728,42748.326
+C010035,High-value,Cashback Campaign,Delhi,62076.29,4,0.688,42724.847
+C003893,At-risk,Cashback Campaign,Bengaluru,47171.81,3,0.906,42714.873
+C004064,At-risk,Cashback Campaign,Ahmedabad,82782.44,0,0.514,42583.781
+C003734,At-risk,Cashback Campaign,Lucknow,50139.25,2,0.849,42547.21
+C008274,High-value,Organic,Mumbai,376306.36,4,0.113,42504.309
+C004178,High-value,Organic,Bengaluru,109819.62,1,0.387,42480.97
+C008538,High-value,Cashback Campaign,Delhi,169598.82,4,0.25,42465.561
+C008519,High-value,Cashback Campaign,Chennai,63627.18,4,0.667,42443.308
+C011033,High-value,Cashback Campaign,Bengaluru,137020.66,9,0.309,42390.189
+C010541,High-value,Cashback Campaign,Delhi,74358.96,1,0.569,42311.793
+C005347,High-value,Cashback Campaign,Coimbatore,54778.62,1,0.772,42297.774
+C011140,High-value,Search Ads,Chennai,101146.65,3,0.417,42205.971
+C001385,High-value,Search Ads,Mumbai,222525.8,3,0.19,42191.934
+C002152,High-value,Referral,Chennai,262817.82,2,0.16,42120.396
+C001912,High-value,Referral,Hyderabad,163640.92,1,0.257,42085.401
+C013346,High-value,Organic,Chennai,383361.94,2,0.11,42069.077
+C000828,High-value,Organic,Pune,248766.33,3,0.169,42048.349
+C001135,High-value,Organic,Mumbai,263998.48,3,0.159,41979.129
+C009383,High-value,Cashback Campaign,Mysuru,122870.94,2,0.341,41956.222
+C001959,At-risk,Organic,Lucknow,97455.65,0,0.43,41933.549
+C006356,High-value,Cashback Campaign,Kolkata,105258.27,4,0.397,41830.545
+C000687,High-value,Organic,Surat,241317.45,1,0.173,41793.999
+C005280,High-value,Cashback Campaign,Indore,61518.65,3,0.678,41690.661
+C005802,High-value,Paid Social,Ahmedabad,186263.72,2,0.224,41669.858
+C001515,High-value,Referral,Pune,201784.1,4,0.206,41635.788
+C003127,At-risk,Organic,Mumbai,174177.38,0,0.239,41631.04
+C002726,High-value,Paid Social,Mumbai,102106.96,3,0.408,41613.038
+C003744,High-value,Cashback Campaign,Varanasi,54389.78,0,0.765,41605.55
+C004389,High-value,Cashback Campaign,Delhi,154235.62,0,0.269,41532.274
+C007680,At-risk,Cashback Campaign,Lucknow,69017.12,1,0.6,41418.088
+C008598,High-value,Cashback Campaign,Chennai,61944.97,0,0.669,41410.59
+C009422,High-value,Cashback Campaign,Delhi,77361.02,4,0.534,41339.459
+C009894,Frequent,Cashback Campaign,Bhubaneswar,53379.59,0,0.773,41278.104
+C012789,High-value,Search Ads,Chennai,133984.62,0,0.308,41268.314
+C001591,High-value,Organic,Bengaluru,522687.94,2,0.079,41237.571
+C006374,High-value,Cashback Campaign,Hyderabad,64795.08,1,0.636,41230.828
+C007107,At-risk,Cashback Campaign,Kolkata,59967.09,2,0.688,41230.388
+C007623,At-risk,Organic,Kolkata,282218.65,6,0.146,41209.765
+C006945,At-risk,Cashback Campaign,Delhi,80850.29,3,0.509,41192.045
+C004830,At-risk,Cashback Campaign,Coimbatore,96865.66,2,0.425,41178.491
+C008813,At-risk,Cashback Campaign,Ahmedabad,56208.47,3,0.732,41117.481
+C008298,At-risk,Cashback Campaign,Hyderabad,51702.1,1,0.794,41062.573
+C013224,High-value,Organic,Kolkata,121223.9,0,0.339,41059.194
+C012889,High-value,Paid Social,Mumbai,94177.87,1,0.436,41037.292
+C005949,High-value,Cashback Campaign,Varanasi,56704.75,2,0.723,41012.831
+C011599,At-risk,Organic,Delhi,267003.37,3,0.154,40997.952
+C007194,Frequent,Cashback Campaign,Mumbai,45859.53,0,0.893,40968.502
+C008986,At-risk,Cashback Campaign,Patna,86470.69,0,0.473,40861.346
+C002410,At-risk,Referral,Kochi,169836.23,3,0.24,40842.494
+C002091,High-value,Referral,Mumbai,103140.42,9,0.396,40832.979
+C002898,High-value,Organic,Mumbai,257234.73,0,0.159,40818.481
+C001735,High-value,Search Ads,Hyderabad,173177.2,1,0.235,40765.149
+C013791,High-value,Organic,Mumbai,98232.5,4,0.415,40760.032
+C007884,High-value,Cashback Campaign,Coimbatore,129513.74,1,0.315,40759.849
+C011145,High-value,Cashback Campaign,Mumbai,53050.31,1,0.768,40717.573
+C002911,High-value,Referral,Indore,199739.17,2,0.204,40660.911
+C009695,At-risk,Cashback Campaign,Delhi,48989.6,2,0.83,40645.928
+C004733,High-value,Cashback Campaign,Delhi,73680.77,3,0.551,40615.906
+C010122,High-value,Cashback Campaign,Delhi,112853.72,0,0.36,40592.229
+C011932,High-value,Search Ads,Pune,184200.24,2,0.22,40530.011
+C000338,High-value,Search Ads,Hyderabad,136468.95,0,0.297,40526.661
+C002340,High-value,Organic,Chennai,150353.8,0,0.27,40521.961
+C001695,High-value,Paid Social,Ahmedabad,360364.07,1,0.112,40489.12
+C000739,High-value,Referral,Bhubaneswar,661560.43,7,0.061,40360.7
+C004774,High-value,Organic,Chennai,256996.8,2,0.157,40306.697
+C007036,High-value,Cashback Campaign,Hyderabad,115866.66,0,0.348,40269.995
+C013458,Frequent,Paid Social,Ahmedabad,47259.36,0,0.852,40259.845
+C012952,High-value,Paid Social,Bengaluru,157119.91,2,0.256,40255.179
+C003024,High-value,Paid Social,Delhi,284014.13,1,0.142,40193.751
+C000092,At-risk,Organic,Hyderabad,156730.83,3,0.256,40140.835
+C008775,At-risk,Cashback Campaign,Chandigarh,80383.68,3,0.499,40139.098
+C013071,High-value,Referral,Hyderabad,95855.44,1,0.419,40134.602
+C002113,High-value,Paid Social,Mumbai,144499.18,1,0.278,40127.695
+C001245,At-risk,Search Ads,Varanasi,136677.18,5,0.293,40074.207
+C001253,High-value,Referral,Lucknow,215288.73,2,0.186,40039.899
+C005807,High-value,Cashback Campaign,Varanasi,98568.52,0,0.406,40030.574
+C009142,At-risk,Cashback Campaign,Guntur,71219.39,1,0.562,40005.677
+C000869,At-risk,Paid Social,Hyderabad,130674.61,1,0.306,39975.639
+C005121,High-value,Cashback Campaign,Mumbai,59390.93,0,0.673,39958.986
+C012157,High-value,Referral,Chennai,85515.75,1,0.467,39945.099
+C000138,High-value,Organic,Delhi,274818.5,5,0.145,39900.022
+C013855,High-value,Organic,Indore,77541.52,5,0.514,39892.416
+C009790,High-value,Paid Social,Chennai,100600.04,5,0.396,39790.325
+C008332,High-value,Referral,Bengaluru,307484.63,8,0.129,39766.919
+C002519,High-value,Organic,Patna,239546.48,1,0.166,39763.62
+C001456,At-risk,Search Ads,Mumbai,76563.27,1,0.519,39763.368
+C001847,High-value,Organic,Delhi,127117.6,0,0.313,39763.303
+C012724,High-value,Organic,Mumbai,147291.76,2,0.27,39741.775
+C001422,High-value,Referral,Ahmedabad,152679.13,1,0.26,39709.674
+C007723,At-risk,Cashback Campaign,Bengaluru,48935.1,2,0.811,39697.068
+C008801,High-value,Organic,Pune,181628.47,0,0.218,39668.449
+C002757,At-risk,Search Ads,Bengaluru,232652.26,1,0.17,39654.192
+C005742,High-value,Cashback Campaign,Chennai,63111.66,2,0.625,39448.759
+C013944,At-risk,Search Ads,Delhi,62512.74,1,0.63,39372.372
+C013345,High-value,Referral,Pune,135648.45,2,0.29,39359.032
+C000522,At-risk,Organic,Indore,261829.71,3,0.15,39273.096
+C009211,High-value,Cashback Campaign,Lucknow,80160.42,1,0.49,39268.773
+C010042,High-value,Organic,Pune,146108.71,3,0.269,39265.142
+C010239,High-value,Organic,Mumbai,410485.81,2,0.095,39129.014
+C005020,High-value,Cashback Campaign,Jaipur,66841.07,5,0.585,39089.935
+C007956,High-value,Cashback Campaign,Coimbatore,78285.61,3,0.499,39082.521
+C004946,High-value,Cashback Campaign,Lucknow,138544.99,1,0.281,38904.036
+C008275,At-risk,Cashback Campaign,Lucknow,65984.94,0,0.589,38884.635
+C000971,High-value,Organic,Bengaluru,72595.21,2,0.535,38840.65
+C003968,High-value,Referral,Bengaluru,145151.96,1,0.268,38830.929
+C010174,High-value,Cashback Campaign,Mumbai,53404.64,2,0.727,38811.301
+C008140,High-value,Cashback Campaign,Hyderabad,124963.89,4,0.31,38766.579
+C007711,High-value,Cashback Campaign,Cuttack,87169.11,1,0.445,38751.916
+C002833,High-value,Search Ads,Bengaluru,347079.23,3,0.112,38722.867
+C001538,High-value,Paid Social,Mumbai,490720.56,1,0.079,38722.2
+C002179,At-risk,Paid Social,Lucknow,80045.93,2,0.483,38701.962
+C010613,High-value,Cashback Campaign,Ahmedabad,77035.54,0,0.502,38676.631
+C010909,At-risk,Cashback Campaign,Chennai,61113.11,0,0.633,38667.826
+C009435,High-value,Search Ads,Pune,166221.44,4,0.232,38602.141
+C013043,High-value,Search Ads,Nagpur,78265.28,2,0.493,38593.611
+C005036,At-risk,Cashback Campaign,Chennai,73943.39,0,0.522,38563.361
+C003045,High-value,Organic,Ahmedabad,318601.89,2,0.121,38543.458
+C011330,High-value,Organic,Mumbai,311171.47,1,0.124,38484.993
+C002082,High-value,Organic,Chennai,108022.17,1,0.356,38470.835
+C005085,At-risk,Cashback Campaign,Delhi,51316.91,0,0.75,38469.956
+C007203,At-risk,Cashback Campaign,Delhi,78702.69,2,0.489,38462.786
+C009006,High-value,Cashback Campaign,Jaipur,88676.1,1,0.434,38446.974
+C010818,High-value,Cashback Campaign,Hyderabad,71546.17,4,0.537,38420.738
+C003589,High-value,Cashback Campaign,Patna,69239.12,1,0.555,38402.863
+C002399,At-risk,Organic,Hyderabad,139908.23,3,0.274,38337.651
+C000441,High-value,Search Ads,Nagpur,70870.08,1,0.541,38325.998
+C003336,High-value,Referral,Patna,174142.78,5,0.22,38299.369
+C001778,High-value,Organic,Hyderabad,72961.46,3,0.525,38283.902
+C013002,High-value,Search Ads,Bhubaneswar,191230.82,0,0.2,38206.488
+C001865,High-value,Referral,Mumbai,191395.2,2,0.199,38105.488
+C001044,High-value,Referral,Jalandhar,278547.83,5,0.137,38072.507
+C001332,High-value,Referral,Mumbai,111274.22,0,0.342,38042.003
+C006203,High-value,Referral,Ahmedabad,239765.0,4,0.159,38020.508
+C007272,High-value,Organic,Hyderabad,579616.23,5,0.066,38002.693
+C003692,High-value,Cashback Campaign,Bengaluru,75528.99,2,0.502,37953.298
+C010531,At-risk,Cashback Campaign,Mumbai,73394.89,1,0.515,37794.212
+C005422,At-risk,Organic,Ahmedabad,209921.57,2,0.18,37752.614
+C008594,At-risk,Cashback Campaign,Delhi,63785.41,1,0.592,37741.938
+C013812,High-value,Paid Social,Jaipur,87622.68,2,0.43,37690.428
+C007996,High-value,Cashback Campaign,Chennai,60800.59,1,0.62,37667.99
+C000064,High-value,Organic,Mumbai,492748.76,0,0.076,37662.937
+C008935,High-value,Cashback Campaign,Hyderabad,76150.81,1,0.494,37656.217
+C013870,High-value,Paid Social,Udaipur,67201.7,1,0.56,37612.164
+C003835,High-value,Search Ads,Bengaluru,204249.68,0,0.184,37584.397
+C001029,High-value,Paid Social,Lucknow,496087.48,2,0.076,37537.626
+C001039,At-risk,Paid Social,Bengaluru,205011.04,1,0.183,37534.774
+C012846,High-value,Organic,Kolkata,245895.36,2,0.153,37501.209
+C011881,High-value,Paid Social,Ahmedabad,184594.43,4,0.203,37470.025

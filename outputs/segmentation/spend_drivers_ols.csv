@@ -1,0 +1,17 @@
+,coef,pct_effect_on_spend,p_value
+Intercept,7.5774,195251.0787,0.0
+C(city_tier)[T.Tier 2],-0.313,-26.8772,0.0
+C(city_tier)[T.Tier 3],-0.5616,-42.9705,0.0
+C(age_group)[T.25-34],-0.0008,-0.0801,0.9522
+C(age_group)[T.35-44],-0.0103,-1.0251,0.4957
+C(age_group)[T.45-54],-0.0043,-0.4284,0.8179
+C(age_group)[T.55+],-0.0074,-0.7363,0.7579
+C(age_group)[T.Unknown],-0.0237,-2.338,0.7886
+C(kyc_status)[T.Min KYC],0.0236,2.3843,0.033
+"C(acquisition_channel, Treatment('Organic'))[T.Cashback Campaign]",-0.1642,-15.1427,0.0
+"C(acquisition_channel, Treatment('Organic'))[T.Paid Social]",-0.1416,-13.2066,0.0
+"C(acquisition_channel, Treatment('Organic'))[T.Referral]",0.0471,4.8278,0.0014
+"C(acquisition_channel, Treatment('Organic'))[T.Search Ads]",-0.0642,-6.2196,0.0002
+C(primary_device)[T.Web],-0.0033,-0.3247,0.8909
+C(primary_device)[T.iOS],-0.0226,-2.2307,0.1033
+categories,0.2431,27.5236,0.0

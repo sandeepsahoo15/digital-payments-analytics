@@ -1,0 +1,5 @@
+aug_failure_bucket,customers,pct_active_oct_nov
+0 failures,5455,79.2
+1 failure,2217,73.0
+2 failures,746,68.0
+3+ failures,497,62.6

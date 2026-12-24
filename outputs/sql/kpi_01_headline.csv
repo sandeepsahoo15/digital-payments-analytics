@@ -1,0 +1,2 @@
+total_transactions,successful_transactions,failed_transactions,success_rate_pct,tpv_inr,avg_transaction_value_inr,active_customers,merchant_fee_revenue_inr,cashback_cost_inr
+753170,720976,32194,95.73,891828942,1236.97,19145,10157286,3783236

@@ -1,0 +1,5 @@
+spend_quartile,customers,min_spend_inr,avg_spend_inr,max_spend_inr
+1,4787,75,4426,9935
+2,4786,9937,17537,26725
+3,4786,26728,40546,59022
+4,4786,59062,123831,1796604
