@@ -1,0 +1,170 @@
+/// One row per payment attempt. transaction_id and the exact timestamp are left out to keep the file small.
+table transactions_clean
+	lineageTag: 250fbc6b-d59e-5310-9cb5-b0d1cf7f2d06
+
+	column customer_id
+		dataType: string
+		isHidden
+		lineageTag: ea2a5f96-60a2-59fa-9009-f828ccabd0a9
+		summarizeBy: none
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = User
+
+	column merchant_id
+		dataType: string
+		isHidden
+		lineageTag: 47b09492-6ce6-511a-9d15-9f5a5902b8f4
+		summarizeBy: none
+		sourceColumn: merchant_id
+
+		annotation SummarizationSetBy = User
+
+	column transaction_date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: c57713c4-54bb-5dbd-8420-60b7b49666ab
+		summarizeBy: none
+		sourceColumn: transaction_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column txn_hour
+		dataType: int64
+		formatString: 0
+		lineageTag: 8f5577b4-d6d8-590d-b743-86653d1b4cf6
+		summarizeBy: none
+		sourceColumn: txn_hour
+
+		annotation SummarizationSetBy = User
+
+	column amount
+		dataType: double
+		lineageTag: 2589ee53-e662-53b3-8bcd-ae56e671693a
+		summarizeBy: none
+		sourceColumn: amount
+
+		annotation SummarizationSetBy = User
+
+	column merchant_category
+		dataType: string
+		lineageTag: 8e5e3767-1419-59f3-8078-e354254473f9
+		summarizeBy: none
+		sourceColumn: merchant_category
+
+		annotation SummarizationSetBy = User
+
+	column city
+		dataType: string
+		lineageTag: ce7f55cc-4066-54df-ae42-15e69f1e7405
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = User
+
+	column state
+		dataType: string
+		lineageTag: 57676eaf-4fe6-5179-bb7a-742cba784bc7
+		summarizeBy: none
+		sourceColumn: state
+
+		annotation SummarizationSetBy = User
+
+	column payment_method
+		dataType: string
+		lineageTag: 43f5c630-47b9-516e-89e4-91d5b665571b
+		summarizeBy: none
+		sourceColumn: payment_method
+
+		annotation SummarizationSetBy = User
+
+	column device_type
+		dataType: string
+		lineageTag: 8e739ab6-9d4f-578d-ac5a-7d51d00f57ca
+		summarizeBy: none
+		sourceColumn: device_type
+
+		annotation SummarizationSetBy = User
+
+	column upi_bank
+		dataType: string
+		lineageTag: ccb57b16-8a13-56f4-8b49-927f7874579d
+		summarizeBy: none
+		sourceColumn: upi_bank
+
+		annotation SummarizationSetBy = User
+
+	column transaction_status
+		dataType: string
+		lineageTag: 6fa89e4f-6763-5302-9d6c-093b0c3e7ee0
+		summarizeBy: none
+		sourceColumn: transaction_status
+
+		annotation SummarizationSetBy = User
+
+	column failure_reason
+		dataType: string
+		lineageTag: db2c6bb7-b903-5853-9f66-d46fc37523ed
+		summarizeBy: none
+		sourceColumn: failure_reason
+
+		annotation SummarizationSetBy = User
+
+	column is_success
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 29e285ad-e0da-524b-a86c-34c87b2f3942
+		summarizeBy: none
+		sourceColumn: is_success
+
+		annotation SummarizationSetBy = User
+
+	column customer_type
+		dataType: string
+		lineageTag: fcc36b55-8ad7-5fec-b3cd-30daf3c52cf4
+		summarizeBy: none
+		sourceColumn: customer_type
+
+		annotation SummarizationSetBy = User
+
+	column cashback
+		dataType: double
+		lineageTag: e1973a51-d27f-59ff-b416-296673762514
+		summarizeBy: none
+		sourceColumn: cashback
+
+		annotation SummarizationSetBy = User
+
+	column merchant_fee
+		dataType: double
+		lineageTag: 0952e835-55a3-511e-a6d7-109fe5012203
+		summarizeBy: none
+		sourceColumn: merchant_fee
+
+		annotation SummarizationSetBy = User
+
+	column failure_type
+		dataType: string
+		lineageTag: 3ee3d55b-b5d1-53b8-8dd2-79edcefb94d1
+		summarizeBy: none
+		sourceColumn: failure_type
+
+		annotation SummarizationSetBy = User
+
+	partition transactions_clean = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Binary.Decompress(File.Contents(Text.TrimEnd(RepoFolder, "\") & "\data\processed\transactions_clean.csv.gz"), Compression.GZip), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Kept = Table.SelectColumns(Headers, {"customer_id", "merchant_id", "transaction_date", "txn_hour", "amount", "merchant_category", "city", "state", "payment_method", "device_type", "upi_bank", "transaction_status", "failure_reason", "is_success", "customer_type", "cashback", "merchant_fee"}),
+				    BlanksToNull = Table.ReplaceValue(Kept, "", null, Replacer.ReplaceValue, Table.ColumnNames(Kept)),
+				    Typed = Table.TransformColumnTypes(BlanksToNull, {{"customer_id", type text}, {"merchant_id", type text}, {"transaction_date", type date}, {"txn_hour", Int64.Type}, {"amount", type number}, {"merchant_category", type text}, {"city", type text}, {"state", type text}, {"payment_method", type text}, {"device_type", type text}, {"upi_bank", type text}, {"transaction_status", type text}, {"failure_reason", type text}, {"is_success", Int64.Type}, {"customer_type", type text}, {"cashback", type number}, {"merchant_fee", type number}}, "en-US"),
+				    FailureType = Table.AddColumn(Typed, "failure_type", each if [failure_reason] = null then null else if List.Contains({"Bank server down", "Timeout"}, [failure_reason]) then "Technical" else "User-side", type text)
+				in
+				    FailureType
+
+	annotation PBI_ResultType = Table

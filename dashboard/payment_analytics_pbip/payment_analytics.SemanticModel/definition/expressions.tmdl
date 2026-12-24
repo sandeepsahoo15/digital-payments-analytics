@@ -1,0 +1,5 @@
+/// The folder that holds this repository. Change it if you cloned or unzipped the project somewhere else.
+expression RepoFolder = "C:\path\to\digital-payments-analytics" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 43da41cd-d1e8-5d4b-afbd-6b09e1c4d7bc
+
+	annotation PBI_ResultType = Text

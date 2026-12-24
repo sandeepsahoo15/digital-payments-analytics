@@ -1,0 +1,92 @@
+/// One row per customer.
+table customers_clean
+	lineageTag: 0a8e8527-9805-5d51-8b42-3996a09d9d46
+
+	column customer_id
+		dataType: string
+		lineageTag: c8856605-620b-520c-bf6a-e9fe7c2ba5be
+		summarizeBy: none
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = User
+
+	column signup_date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: ede036be-28a3-5fd3-aac5-2d97b039a0f7
+		summarizeBy: none
+		sourceColumn: signup_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column acquisition_channel
+		dataType: string
+		lineageTag: aaf33481-8907-5efe-9c63-b61611e7b927
+		summarizeBy: none
+		sourceColumn: acquisition_channel
+
+		annotation SummarizationSetBy = User
+
+	column age_group
+		dataType: string
+		lineageTag: e47b88ab-6d8b-5b68-a879-65c5843885f8
+		summarizeBy: none
+		sourceColumn: age_group
+
+		annotation SummarizationSetBy = User
+
+	column kyc_status
+		dataType: string
+		lineageTag: b8fba6dc-7b06-52bd-a3cf-f93033c83eed
+		summarizeBy: none
+		sourceColumn: kyc_status
+
+		annotation SummarizationSetBy = User
+
+	column city
+		dataType: string
+		lineageTag: d4d41470-c6ad-5782-a59b-7093bb3bcce3
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = User
+
+	column primary_device
+		dataType: string
+		lineageTag: c2f7c2c0-9953-509b-a7b3-a89a0fd2977a
+		summarizeBy: none
+		sourceColumn: primary_device
+
+		annotation SummarizationSetBy = User
+
+	column state
+		dataType: string
+		lineageTag: 49a7340c-21e1-5ab4-ad6c-926a8cf4dd3f
+		summarizeBy: none
+		sourceColumn: state
+
+		annotation SummarizationSetBy = User
+
+	column city_tier
+		dataType: string
+		lineageTag: 324ca569-c534-5a39-a1c5-4e914a476ad9
+		summarizeBy: none
+		sourceColumn: city_tier
+
+		annotation SummarizationSetBy = User
+
+	partition customers_clean = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(Text.TrimEnd(RepoFolder, "\") & "\data\processed\customers_clean.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Kept = Table.SelectColumns(Headers, {"customer_id", "signup_date", "acquisition_channel", "age_group", "kyc_status", "city", "primary_device", "state", "city_tier"}),
+				    BlanksToNull = Table.ReplaceValue(Kept, "", null, Replacer.ReplaceValue, Table.ColumnNames(Kept)),
+				    Typed = Table.TransformColumnTypes(BlanksToNull, {{"customer_id", type text}, {"signup_date", type date}, {"acquisition_channel", type text}, {"age_group", type text}, {"kyc_status", type text}, {"city", type text}, {"primary_device", type text}, {"state", type text}, {"city_tier", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

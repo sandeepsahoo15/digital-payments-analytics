@@ -1,0 +1,205 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "forecast_v06",
+  "position": {
+    "x": 16,
+    "y": 440,
+    "z": 6000,
+    "height": 268,
+    "width": 618,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "forecast_horizons"
+                    }
+                  },
+                  "Property": "horizon_days"
+                }
+              },
+              "queryRef": "forecast_horizons.horizon_days",
+              "nativeQueryRef": "horizon_days",
+              "displayName": "Days ahead"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "forecast_horizons"
+                    }
+                  },
+                  "Property": "forecast_attempts"
+                }
+              },
+              "queryRef": "forecast_horizons.forecast_attempts",
+              "nativeQueryRef": "forecast_attempts",
+              "displayName": "Forecast transactions"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "forecast_horizons"
+                    }
+                  },
+                  "Property": "avg_per_day"
+                }
+              },
+              "queryRef": "forecast_horizons.avg_per_day",
+              "nativeQueryRef": "avg_per_day",
+              "displayName": "Average per day"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "forecast_horizons"
+                    }
+                  },
+                  "Property": "peak_day"
+                }
+              },
+              "queryRef": "forecast_horizons.peak_day",
+              "nativeQueryRef": "peak_day",
+              "displayName": "Peak day"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "forecast_horizons"
+                    }
+                  },
+                  "Property": "peak_day_upper_80"
+                }
+              },
+              "queryRef": "forecast_horizons.peak_day_upper_80",
+              "nativeQueryRef": "peak_day_upper_80",
+              "displayName": "Plan capacity for (80% upper)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "forecast_horizons"
+                  }
+                },
+                "Property": "horizon_days"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "grid": [
+        {
+          "properties": {
+            "rowPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Forecast for the next 30, 60 and 90 days'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Forecast for the next 30, 60 and 90 days'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,42 @@
+/// One row per merchant.
+table merchants_clean
+	lineageTag: 32000235-f05b-5fb3-b584-40f4d8bfb53f
+
+	column merchant_id
+		dataType: string
+		lineageTag: 25671cad-c380-5ce9-a6d2-75f7e55e724f
+		summarizeBy: none
+		sourceColumn: merchant_id
+
+		annotation SummarizationSetBy = User
+
+	column merchant_category
+		dataType: string
+		lineageTag: 868a1ec8-fbf8-57a3-ba5d-e3658f43ec67
+		summarizeBy: none
+		sourceColumn: merchant_category
+
+		annotation SummarizationSetBy = User
+
+	column merchant_fee_rate
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 4f9e6fb9-4eee-5fe4-a1ae-816bec3165a5
+		summarizeBy: none
+		sourceColumn: merchant_fee_rate
+
+		annotation SummarizationSetBy = User
+
+	partition merchants_clean = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(Text.TrimEnd(RepoFolder, "\") & "\data\processed\merchants_clean.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Kept = Table.SelectColumns(Headers, {"merchant_id", "merchant_category", "merchant_fee_rate"}),
+				    BlanksToNull = Table.ReplaceValue(Kept, "", null, Replacer.ReplaceValue, Table.ColumnNames(Kept)),
+				    Typed = Table.TransformColumnTypes(BlanksToNull, {{"merchant_id", type text}, {"merchant_category", type text}, {"merchant_fee_rate", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

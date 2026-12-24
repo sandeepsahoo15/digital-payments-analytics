@@ -51,7 +51,7 @@ Real payments data is confidential, so the dataset is **synthetic and clearly do
 
 - **MySQL 8** (tested on MySQL 8.0 and MariaDB 10.11): schema, indexes, 30 analytical queries
 - **Python**: pandas, NumPy, Matplotlib, Seaborn, scikit-learn, statsmodels
-- **Power BI**: 4-page dashboard, DAX measures, custom theme
+- **Power BI**: 4-page dashboard, 46 DAX measures, custom theme
 - **Excel**: KPI dashboard with month selector (INDEX/MATCH, SUMIFS)
 - **Jupyter**: end-to-end walkthrough notebook
 
@@ -77,8 +77,13 @@ digital-payments-analytics/
 │   ├── sql_runner.py           runs every SQL query and saves results to outputs/sql/
 │   └── run_pipeline.py         rebuilds everything end to end
 ├── notebooks/analysis.ipynb    walkthrough with outputs
-├── dashboard/                  Power BI build guide, theme, Excel dashboard
-├── images/                     charts used in this README
+├── dashboard/
+│   ├── payment_analytics.pbix  the 4-page Power BI report, data included
+│   ├── payment_analytics_pbip/ the same report as text files
+│   ├── POWER_BI_GUIDE.md       data model, refresh steps, DAX measures
+│   ├── payments_theme.json     colours and fonts
+│   └── payments_kpi_dashboard.xlsx  Excel dashboard
+├── images/                     charts and Power BI screenshots
 ├── outputs/                    every query result and model output as CSV
 ├── INSIGHTS.md                 business memo with recommendations
 ├── requirements.txt
@@ -161,22 +166,25 @@ The simple models failed because the festive season ended inside the test window
 
 ## Power BI Dashboard
 
-Four pages, built from `data/processed/` with the DAX measures and theme in [`dashboard/`](dashboard/):
+The four-page report is [`dashboard/payment_analytics.pbix`](dashboard/payment_analytics.pbix). Its data is inside the file, so it opens in Power BI Desktop with nothing else to set up.
 
-1. **Executive Overview:** total transactions, TPV, ATV, success rate, active customers, MoM growth; monthly trend; category performance; transaction status.
-2. **Customer Intelligence:** segments, RFM scatter, frequency distribution, retention by channel, top customers.
-3. **Transaction Analytics:** city and state, merchant category, payment method, weekday × hour heatmap, failures by bank and reason.
-4. **Forecasting:** actual vs forecast volume with 80% interval, 30/60/90-day totals, expected growth.
+**1. Executive Overview:** KPI cards; monthly TPV, successful transactions, failure rate and net revenue; TPV by merchant category.
 
-*Status: the Power BI report file (`.pbix`) and page screenshots are being added. The Excel dashboard linked below is complete.*
+![Power BI: Executive Overview](images/powerbi_overview.png)
 
-<!-- Uncomment once the screenshots are in images/: -->
-<!-- ![Power BI overview](images/powerbi_overview.png) -->
-<!-- ![Power BI customers](images/powerbi_customers.png) -->
-<!-- ![Power BI transactions](images/powerbi_transactions.png) -->
-<!-- ![Power BI forecast](images/powerbi_forecast.png) -->
+**2. Customer Intelligence:** customer and TPV share by segment; recency against spend; payment frequency; share of sign-ups still active by channel and month; top 20 customers.
 
-Build steps, 30 DAX measures and page layouts: [`dashboard/POWER_BI_GUIDE.md`](dashboard/POWER_BI_GUIDE.md). An Excel version of the KPI dashboard is in [`dashboard/payments_kpi_dashboard.xlsx`](dashboard/payments_kpi_dashboard.xlsx).
+![Power BI: Customer Intelligence](images/powerbi_customers.png)
+
+**3. Transaction Analytics:** weekday × hour heatmap; failure reasons; UPI success rate by partner bank; TPV by state and payment method.
+
+![Power BI: Transaction Analytics](images/powerbi_transactions.png)
+
+**4. Forecasting:** daily actual volume, test prediction and forecast with the 80% interval; 30/60/90-day totals; average volume by weekday.
+
+![Power BI: Forecasting](images/powerbi_forecast.png)
+
+Data model, refresh steps and all 46 DAX measures: [`dashboard/POWER_BI_GUIDE.md`](dashboard/POWER_BI_GUIDE.md). The same report is also saved as text files in [`dashboard/payment_analytics_pbip/`](dashboard/payment_analytics_pbip/), so changes can be reviewed in Git. An Excel version of the KPI dashboard is in [`dashboard/payments_kpi_dashboard.xlsx`](dashboard/payments_kpi_dashboard.xlsx).
 
 ## Key Business Insights
 
@@ -184,7 +192,7 @@ Full memo with owners: [`INSIGHTS.md`](INSIGHTS.md).
 
 1. **27% of customers (High-value) drive 56% of TPV.** Retention of this group matters more than acquisition.
 2. **The At-risk segment holds 30% of TPV** and its typical customer has been inactive for 99 days. The top 500 by value at risk represent ₹2.7 Cr.
-3. **The cashback campaign lost ₹19.3 lakh** and only 14% of its users remain, against 54% for same-period users from other channels. Referral users are worth twice as much and 75% stay.
+3. **The cashback campaign lost ₹19.3 lakh** and only 14% of its users were still active in October–November, against 54% of users who joined in the same months through other channels. Referral users are worth twice as much and 75% stay.
 4. **Failed payments cause churn.** A bank outage pushed UPI failures to 23% in August; customers with 3+ failures retained 17 points worse.
 5. **Electronics, Travel and Fashion are 59% of TPV but 83% of revenue.** Grocery has the most transactions and 2% of revenue.
 6. **Demand peaks 7–10 pm, on weekends (+23% Sunday), on salary days (+15%) and in the festive season (+34–42%).**
@@ -237,7 +245,7 @@ cmd /c "mysql --local-infile=1 -u root -p < sql\00_schema.sql"
 $env:MYSQL_PASSWORD = "yourpassword"; python python/sql_runner.py
 ```
 
-`data/processed/transactions_clean.csv` (113 MB) is not committed because of GitHub's file-size limit; step 1 recreates it in about 15 seconds.
+`data/processed/transactions_clean.csv` (113 MB) is not committed because of GitHub's file-size limit; step 1 recreates it. The compressed copy, `transactions_clean.csv.gz`, is in the repo, and Power BI reads it on refresh.
 
 ## Future Improvements
 

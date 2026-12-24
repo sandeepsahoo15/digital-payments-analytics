@@ -1,0 +1,21 @@
+relationship b35225f8-7585-5259-845a-2a6a1b4a937e
+	fromColumn: transactions_clean.customer_id
+	toColumn: customers_clean.customer_id
+
+relationship efd5c877-d7f3-580e-94ac-b34a791684d0
+	fromCardinality: one
+	crossFilteringBehavior: bothDirections
+	fromColumn: customer_segments.customer_id
+	toColumn: customers_clean.customer_id
+
+relationship 6887c656-5185-51f6-8779-39756be4d67b
+	fromColumn: transactions_clean.merchant_id
+	toColumn: merchants_clean.merchant_id
+
+relationship f6f85040-18bc-58c5-af3e-ad56411c7f9a
+	fromColumn: transactions_clean.transaction_date
+	toColumn: Date.Date
+
+relationship 5b4c15e5-e930-528f-a7c4-77cd2cd8ce35
+	fromColumn: forecast_daily.date
+	toColumn: Date.Date

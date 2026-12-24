@@ -1,0 +1,133 @@
+/// One row per paying customer: RFM values, scores and segment.
+table customer_segments
+	lineageTag: a70ba4ae-1fae-5b60-ab62-e0d8589e1786
+
+	column customer_id
+		dataType: string
+		lineageTag: 07e0beec-f7aa-59e6-9436-a07ec3465c9d
+		summarizeBy: none
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = User
+
+	column recency_days
+		dataType: int64
+		formatString: #,0
+		lineageTag: d6823bea-496a-52c0-8a4b-1bdae7bebe17
+		summarizeBy: none
+		sourceColumn: recency_days
+
+		annotation SummarizationSetBy = User
+
+	column frequency
+		dataType: int64
+		formatString: #,0
+		lineageTag: 0317cc7a-b745-5b52-af35-03ecf4b4f38c
+		summarizeBy: none
+		sourceColumn: frequency
+
+		annotation SummarizationSetBy = User
+
+	column monetary
+		dataType: double
+		formatString: #,0
+		lineageTag: dec98841-50e7-59e1-89c0-ba3ea55f4e91
+		summarizeBy: none
+		sourceColumn: monetary
+
+		annotation SummarizationSetBy = User
+
+	column R
+		dataType: int64
+		formatString: #,0
+		lineageTag: 9d0fb9e1-c477-57d6-87c8-e6ed6360653f
+		summarizeBy: none
+		sourceColumn: R
+
+		annotation SummarizationSetBy = User
+
+	column F
+		dataType: int64
+		formatString: #,0
+		lineageTag: 639de6e0-472c-5165-a306-bdd3e3f90087
+		summarizeBy: none
+		sourceColumn: F
+
+		annotation SummarizationSetBy = User
+
+	column M
+		dataType: int64
+		formatString: #,0
+		lineageTag: 7227250d-cdad-5765-adb6-3274209daeff
+		summarizeBy: none
+		sourceColumn: M
+
+		annotation SummarizationSetBy = User
+
+	column RFM_score
+		dataType: string
+		lineageTag: e03763a7-dcd8-5af7-bc46-46ac1a8d1cc5
+		summarizeBy: none
+		sourceColumn: RFM_score
+
+		annotation SummarizationSetBy = User
+
+	column segment
+		dataType: string
+		lineageTag: a43b61c7-d22b-5ff5-b012-b22eaaec8b61
+		summarizeBy: none
+		sourceColumn: segment
+
+		annotation SummarizationSetBy = User
+
+	column city
+		dataType: string
+		lineageTag: b6ba5f45-0723-51d8-99da-42803ad2e987
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = User
+
+	column 'Segment Group'
+		dataType: string
+		lineageTag: 5e509c65-3d85-59f6-9c3c-9f3b739abcc4
+		summarizeBy: none
+		sourceColumn: Segment Group
+
+		annotation SummarizationSetBy = User
+
+	column 'Frequency Band'
+		dataType: string
+		lineageTag: a732b6b5-2d4c-5a4b-9ed8-a39dc2b6c251
+		summarizeBy: none
+		sourceColumn: Frequency Band
+		sortByColumn: 'Frequency Band No'
+
+		annotation SummarizationSetBy = User
+
+	column 'Frequency Band No'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 3c65b338-ab0f-5d84-aa89-dc8eea38f594
+		summarizeBy: none
+		sourceColumn: Frequency Band No
+
+		annotation SummarizationSetBy = User
+
+	partition customer_segments = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(Text.TrimEnd(RepoFolder, "\") & "\data\processed\customer_segments.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Kept = Table.SelectColumns(Headers, {"customer_id", "recency_days", "frequency", "monetary", "R", "F", "M", "RFM_score", "segment", "city"}),
+				    BlanksToNull = Table.ReplaceValue(Kept, "", null, Replacer.ReplaceValue, Table.ColumnNames(Kept)),
+				    Typed = Table.TransformColumnTypes(BlanksToNull, {{"customer_id", type text}, {"recency_days", Int64.Type}, {"frequency", Int64.Type}, {"monetary", type number}, {"R", Int64.Type}, {"F", Int64.Type}, {"M", Int64.Type}, {"RFM_score", type text}, {"segment", type text}, {"city", type text}}, "en-US"),
+				    SegmentGroup = Table.AddColumn(Typed, "Segment Group", each if [segment] = "High-value" or [segment] = "At-risk" then [segment] else "Other segments", type text),
+				    BandNo = Table.AddColumn(SegmentGroup, "Frequency Band No", each if [frequency] <= 5 then 1 else if [frequency] <= 20 then 2 else if [frequency] <= 50 then 3 else if [frequency] <= 100 then 4 else 5, Int64.Type),
+				    Band = Table.AddColumn(BandNo, "Frequency Band", each {"1-5", "6-20", "21-50", "51-100", "Over 100"}{[Frequency Band No] - 1}, type text)
+				in
+				    Band
+
+	annotation PBI_ResultType = Table

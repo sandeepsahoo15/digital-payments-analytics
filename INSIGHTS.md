@@ -8,7 +8,7 @@
 
 TPV grew from ₹0.65 Cr in December 2025 to ₹12.4 Cr in November 2026, and monthly active customers grew from 889 to 9,993. The growth is real, but three things put it at risk:
 
-1. **The Mar–May cashback campaign bought customers who did not stay.** It cost ₹33.6 lakh in cashback against ₹14.2 lakh in fee revenue (a net loss of ₹19.3 lakh), and only 14% of its users still pay with us, against 54% of users who joined in the same months through other channels.
+1. **The Mar–May cashback campaign bought customers who did not stay.** It cost ₹33.6 lakh in cashback against ₹14.2 lakh in fee revenue (a net loss of ₹19.3 lakh), and only 14% of its users still paid with us in October–November, against 54% of users who joined in the same months through other channels.
 2. **Failed payments drive customers away.** One partner bank's UPI failure rate hit 23% in August (normal is about 4%). Customers who hit 3 or more failures that month were 17 points less likely to still be active in Oct–Nov (63% vs 79%).
 3. **A third of TPV sits with customers who are drifting.** The At-risk segment is 22% of customers and 30% of TPV, and its typical customer has not paid in 99 days.
 

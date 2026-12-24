@@ -1,0 +1,117 @@
+/// One row per day, December 2025 to February 2027.
+table Date
+	lineageTag: 472e6f61-6ff6-5c51-9b1a-04427fa5eba9
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: dd mmm yyyy
+		lineageTag: 4eef6110-fa51-5557-9d92-3b38eff7295a
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 0ed7d4b3-0156-5da3-8328-b3ae17f23b75
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = User
+
+	column Month
+		dataType: string
+		lineageTag: 8d023aa6-e3b0-5a98-85fa-54e58723fa5c
+		summarizeBy: none
+		sourceColumn: Month
+
+		annotation SummarizationSetBy = User
+
+	column 'Month Name'
+		dataType: string
+		lineageTag: 55099cc9-fbf4-5e93-a48a-1d2e20284cf7
+		summarizeBy: none
+		sourceColumn: Month Name
+		sortByColumn: 'Month'
+
+		annotation SummarizationSetBy = User
+
+	column 'Month Start'
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: e825a025-3da3-58b6-9d80-d486e90a4efb
+		summarizeBy: none
+		sourceColumn: Month Start
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Weekday
+		dataType: string
+		lineageTag: 9a269390-9f2d-5282-884e-ad57752299e2
+		summarizeBy: none
+		sourceColumn: Weekday
+		sortByColumn: 'Weekday No'
+
+		annotation SummarizationSetBy = User
+
+	column 'Weekday No'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: bde20ee6-6d9d-589e-8830-566f4b46870f
+		summarizeBy: none
+		sourceColumn: Weekday No
+
+		annotation SummarizationSetBy = User
+
+	column 'Is Weekend'
+		dataType: boolean
+		lineageTag: e63ff4fb-7c05-5848-bde3-e787df9948cf
+		summarizeBy: none
+		sourceColumn: Is Weekend
+
+		annotation SummarizationSetBy = User
+
+	column 'Day Of Month'
+		dataType: int64
+		formatString: 0
+		lineageTag: 9b9a7cf0-1143-56f3-a23d-4922be488b5d
+		summarizeBy: none
+		sourceColumn: Day Of Month
+
+		annotation SummarizationSetBy = User
+
+	column Period
+		dataType: string
+		lineageTag: 963239b6-157a-5569-91c9-495cd8ee1a61
+		summarizeBy: none
+		sourceColumn: Period
+
+		annotation SummarizationSetBy = User
+
+	partition Date = m
+		mode: import
+		source =
+				let
+				    Days = List.Dates(#date(2025, 12, 1), 455, #duration(1, 0, 0, 0)),
+				    AsTable = Table.FromList(Days, Splitter.SplitByNothing(), type table [Date = date]),
+				    AddYear = Table.AddColumn(AsTable, "Year", each Date.Year([Date]), Int64.Type),
+				    AddMonth = Table.AddColumn(AddYear, "Month", each Date.ToText([Date], [Format = "yyyy-MM", Culture = "en-US"]), type text),
+				    AddMonthName = Table.AddColumn(AddMonth, "Month Name", each Date.ToText([Date], [Format = "MMM yy", Culture = "en-US"]), type text),
+				    AddMonthStart = Table.AddColumn(AddMonthName, "Month Start", each Date.StartOfMonth([Date]), type date),
+				    AddWeekday = Table.AddColumn(AddMonthStart, "Weekday", each Date.ToText([Date], [Format = "ddd", Culture = "en-US"]), type text),
+				    AddWeekdayNo = Table.AddColumn(AddWeekday, "Weekday No", each Date.DayOfWeek([Date], Day.Monday) + 1, Int64.Type),
+				    AddWeekend = Table.AddColumn(AddWeekdayNo, "Is Weekend", each [Weekday No] >= 6, type logical),
+				    AddDay = Table.AddColumn(AddWeekend, "Day Of Month", each Date.Day([Date]), Int64.Type),
+				    AddPeriod = Table.AddColumn(AddDay, "Period", each if [Date] <= #date(2026, 11, 30) then "Actual" else "Forecast", type text)
+				in
+				    AddPeriod
+
+	annotation PBI_ResultType = Table

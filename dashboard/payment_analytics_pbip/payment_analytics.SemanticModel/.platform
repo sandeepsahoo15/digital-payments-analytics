@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "payment_analytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7eb92c1c-747a-59c6-acf1-4474d9b85c59"
+  }
+}

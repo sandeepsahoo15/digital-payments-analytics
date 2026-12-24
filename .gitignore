@@ -1,5 +1,6 @@
 # Large generated file (~130 MB, over GitHub's 100 MB limit).
 # Rebuild with: python python/01_data_cleaning.py   (reads data/raw/transactions.csv.gz)
+# The compressed copy, transactions_clean.csv.gz, is committed.
 data/processed/transactions_clean.csv
 
 __pycache__/

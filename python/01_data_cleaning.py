@@ -86,6 +86,10 @@ cols = ["transaction_id", "customer_id", "merchant_id", "transaction_datetime", 
 tx = tx[cols]
 # "\n" line endings on every OS: MySQL LOAD DATA would otherwise keep Windows' "\r" in the last column
 tx.to_csv(PROC / "transactions_clean.csv", index=False, date_format="%Y-%m-%d %H:%M:%S", lineterminator="\n")
+# Compressed copy for the Power BI model (the plain CSV is too large for GitHub)
+# mtime=1 leaves the run time out of the file, so Git only sees a change when the data changes
+tx.to_csv(PROC / "transactions_clean.csv.gz", index=False, date_format="%Y-%m-%d %H:%M:%S", lineterminator="\n",
+          compression={"method": "gzip", "mtime": 1})
 cust.to_csv(PROC / "customers_clean.csv", index=False, lineterminator="\n")
 mer.to_csv(PROC / "merchants_clean.csv", index=False, lineterminator="\n")
 pd.DataFrame(log).to_csv(OUT / "data_quality_report.csv", index=False)

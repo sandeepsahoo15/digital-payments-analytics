@@ -1,0 +1,309 @@
+/// All DAX measures used in the report.
+table _Measures
+	lineageTag: 82e364a2-0ac2-547c-b103-3325403a3e08
+
+	/// All payment attempts, successful or not.
+	measure 'Total Transactions' = COUNTROWS ( transactions_clean )
+		formatString: #,0
+		displayFolder: 1 Volume
+		lineageTag: 5ef1330f-e9b2-573b-8cf4-6bb9901c67d2
+
+	/// Attempts that went through.
+	measure 'Successful Transactions' = CALCULATE ( [Total Transactions], transactions_clean[is_success] = 1 )
+		formatString: #,0
+		displayFolder: 1 Volume
+		lineageTag: 8764928b-6083-5d78-9456-44e2af49629d
+
+	/// Attempts that failed.
+	measure 'Failed Transactions' = [Total Transactions] - [Successful Transactions]
+		formatString: #,0
+		displayFolder: 1 Volume
+		lineageTag: 2836fe71-252f-54fe-af02-89488e635628
+
+	/// Successful attempts divided by all attempts.
+	measure 'Success Rate' = DIVIDE ( [Successful Transactions], [Total Transactions] )
+		formatString: 0.0%
+		displayFolder: 1 Volume
+		lineageTag: a55c3d2c-a18b-5816-9b7f-ee6a9810ae61
+
+	/// Failed attempts divided by all attempts.
+	measure 'Failure Rate' = DIVIDE ( [Failed Transactions], [Total Transactions] )
+		formatString: 0.0%
+		displayFolder: 1 Volume
+		lineageTag: 441b493c-584a-5c71-8f80-0a8cbf508ce0
+
+	/// Attempts in thousands, for the hourly heatmap.
+	measure 'Attempts (K)' = DIVIDE ( [Total Transactions], 1000 )
+		formatString: 0.0
+		displayFolder: 1 Volume
+		lineageTag: 6e30d450-3071-5cf8-b713-0846f9377b75
+
+	/// Failures caused by the bank or the network.
+	measure 'Technical Failures' = CALCULATE ( [Total Transactions], transactions_clean[failure_type] = "Technical" )
+		formatString: #,0
+		displayFolder: 1 Volume
+		lineageTag: b49ecf7a-f812-582d-a694-bb8eaee5601f
+
+	/// Technical failures divided by all failures.
+	measure 'Technical Failure Share' = DIVIDE ( [Technical Failures], [Failed Transactions] )
+		formatString: 0.0%
+		displayFolder: 1 Volume
+		lineageTag: 5dcd452b-f9de-5605-b721-f5d315629bc8
+
+	/// Share of attempts made by UPI.
+	measure 'UPI Share' = DIVIDE ( CALCULATE ( [Total Transactions], transactions_clean[payment_method] = "UPI" ), [Total Transactions] )
+		formatString: 0.0%
+		displayFolder: 1 Volume
+		lineageTag: 3fa77ca6-6387-5ad9-ba78-98f1615108c7
+
+	/// Total payment value of successful transactions.
+	measure 'TPV' = CALCULATE ( SUM ( transactions_clean[amount] ), transactions_clean[is_success] = 1 )
+		formatString: """₹""#,0"
+		displayFolder: 2 Value
+		lineageTag: 403fa3d6-ff41-576f-b0d1-c64d63b97b84
+
+	/// TPV in crore rupees.
+	measure 'TPV (₹ Cr)' = DIVIDE ( [TPV], 10000000 )
+		formatString: """₹""0.0"" Cr"""
+		displayFolder: 2 Value
+		lineageTag: aba404eb-cc6b-5919-880d-8e28c9ecedc0
+
+	/// TPV per successful transaction.
+	measure 'Avg Transaction Value' = DIVIDE ( [TPV], [Successful Transactions] )
+		formatString: """₹""#,0"
+		displayFolder: 2 Value
+		lineageTag: 38b27372-7e18-5985-928f-0e269206908e
+
+	/// Category share of the selected TPV.
+	measure 'TPV Share' = DIVIDE ( [TPV], CALCULATE ( [TPV], ALLSELECTED ( transactions_clean[merchant_category] ) ) )
+		formatString: 0.0%
+		displayFolder: 2 Value
+		lineageTag: 21a822d8-7ab3-5fa6-8a69-24914179802b
+
+	/// Merchant fees earned.
+	measure 'Fee Revenue' = SUM ( transactions_clean[merchant_fee] )
+		formatString: """₹""#,0"
+		displayFolder: 2 Value
+		lineageTag: a84c0ed4-c0fd-5aba-a63f-734df4c4367e
+
+	/// Cashback paid out.
+	measure 'Cashback Cost' = SUM ( transactions_clean[cashback] )
+		formatString: """₹""#,0"
+		displayFolder: 2 Value
+		lineageTag: b734e2cf-7db7-59fa-a55c-35b6b73aa238
+
+	/// Fees minus cashback.
+	measure 'Net Revenue' = [Fee Revenue] - [Cashback Cost]
+		formatString: """₹""#,0"
+		displayFolder: 2 Value
+		lineageTag: 4c1b8f71-ff0f-59b6-a979-d97f77d873bc
+
+	/// Net revenue in lakh rupees.
+	measure 'Net Revenue (₹ Lakh)' = DIVIDE ( [Net Revenue], 100000 )
+		formatString: """₹""0.0"" L"";-""₹""0.0"" L"""
+		displayFolder: 2 Value
+		lineageTag: 5b7c5dba-a88d-509e-8d0e-99c24e3575a1
+
+	/// Customers with at least one successful payment.
+	measure 'Active Customers' = CALCULATE ( DISTINCTCOUNT ( transactions_clean[customer_id] ), transactions_clean[is_success] = 1 )
+		formatString: #,0
+		displayFolder: 3 Customers
+		lineageTag: c35ab64f-6a2d-5404-ac55-48cf73ceb200
+
+	/// Successful payments per active customer.
+	measure 'Txns per Customer' = DIVIDE ( [Successful Transactions], [Active Customers] )
+		formatString: 0.0
+		displayFolder: 3 Customers
+		lineageTag: b6e9ac3f-e1f1-5add-b2b6-47c04e995293
+
+	/// Share of TPV from returning customers.
+	measure 'Returning Customer TPV %' = DIVIDE ( CALCULATE ( [TPV], transactions_clean[customer_type] = "Returning" ), [TPV] )
+		formatString: 0.0%
+		displayFolder: 3 Customers
+		lineageTag: 621e1dde-6b19-5603-a78d-fed6cb108c7d
+
+	/// Customers active in the period divided by everyone who had signed up by its end.
+	measure 'Active Share of Sign-ups' = 
+			VAR LastDay = MAX ( 'Date'[Date] )
+			VAR SignedUp = CALCULATE ( COUNTROWS ( customers_clean ), customers_clean[signup_date] <= LastDay )
+			RETURN DIVIDE ( [Active Customers], SignedUp )
+		formatString: 0%
+		displayFolder: 3 Customers
+		lineageTag: e978670e-a35f-5bb9-81b4-088161f2a5ed
+
+	/// TPV one month earlier.
+	measure 'TPV PM' = CALCULATE ( [TPV], DATEADD ( 'Date'[Date], -1, MONTH ) )
+		formatString: """₹""#,0"
+		displayFolder: 4 Growth
+		lineageTag: f9944082-1408-590c-aecb-8f6dcfd4324f
+
+	/// Month-on-month change in TPV. Use it by month.
+	measure 'TPV MoM %' = IF ( NOT ISBLANK ( [TPV] ), DIVIDE ( [TPV] - [TPV PM], [TPV PM] ) )
+		formatString: 0.0%
+		displayFolder: 4 Growth
+		lineageTag: 982ea98f-fd18-5f8d-89a0-fee55794c954
+
+	/// Successful transactions one month earlier.
+	measure 'Transactions PM' = CALCULATE ( [Successful Transactions], DATEADD ( 'Date'[Date], -1, MONTH ) )
+		formatString: #,0
+		displayFolder: 4 Growth
+		lineageTag: 034248aa-3875-570a-98bc-5699522af2e9
+
+	/// Month-on-month change in successful transactions.
+	measure 'Transactions MoM %' = IF ( NOT ISBLANK ( [Successful Transactions] ), DIVIDE ( [Successful Transactions] - [Transactions PM], [Transactions PM] ) )
+		formatString: 0.0%
+		displayFolder: 4 Growth
+		lineageTag: a0ff149b-f049-5d0e-adbc-471755a60409
+
+	/// Active customers one month earlier.
+	measure 'Active Customers PM' = CALCULATE ( [Active Customers], DATEADD ( 'Date'[Date], -1, MONTH ) )
+		formatString: #,0
+		displayFolder: 4 Growth
+		lineageTag: 9e2e5160-1a50-5f22-8dc1-2fad9088f199
+
+	/// Month-on-month change in active customers.
+	measure 'Active Customers MoM %' = IF ( NOT ISBLANK ( [Active Customers] ), DIVIDE ( [Active Customers] - [Active Customers PM], [Active Customers PM] ) )
+		formatString: 0.0%
+		displayFolder: 4 Growth
+		lineageTag: 1a2ef60c-92da-5bdf-815f-64ed23bac043
+
+	/// TPV change in the last month of the selection, for cards.
+	measure 'TPV MoM % (Latest Month)' = 
+			VAR LastDay = CALCULATE ( MAX ( transactions_clean[transaction_date] ) )
+			VAR MonthStart = DATE ( YEAR ( LastDay ), MONTH ( LastDay ), 1 )
+			VAR ThisMonth = CALCULATE ( [TPV], REMOVEFILTERS ( 'Date' ), DATESBETWEEN ( 'Date'[Date], MonthStart, EOMONTH ( MonthStart, 0 ) ) )
+			VAR PriorMonth = CALCULATE ( [TPV], REMOVEFILTERS ( 'Date' ), DATESBETWEEN ( 'Date'[Date], EDATE ( MonthStart, -1 ), MonthStart - 1 ) )
+			RETURN DIVIDE ( ThisMonth - PriorMonth, PriorMonth )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 4 Growth
+		lineageTag: 2825ba40-464c-5637-83dd-268db37f47b4
+
+	/// Customers in the segment.
+	measure 'Segment Customers' = DISTINCTCOUNT ( customer_segments[customer_id] )
+		formatString: #,0
+		displayFolder: 5 Segments
+		lineageTag: 7dd8a0ac-e176-5f72-92ff-c9e52a8196b4
+
+	/// Segment share of customers.
+	measure 'Segment Customer Share' = DIVIDE ( [Segment Customers], CALCULATE ( [Segment Customers], ALL ( customer_segments[segment] ) ) )
+		formatString: 0.0%
+		displayFolder: 5 Segments
+		lineageTag: c9d43631-d227-5858-97c1-e9a159be8916
+
+	/// Segment share of TPV.
+	measure 'Segment TPV Share' = DIVIDE ( SUM ( customer_segments[monetary] ), CALCULATE ( SUM ( customer_segments[monetary] ), ALL ( customer_segments[segment] ) ) )
+		formatString: 0.0%
+		displayFolder: 5 Segments
+		lineageTag: 479a4958-7950-5fe3-b596-9ba9f6c39ccd
+
+	/// TPV share of the High-value segment.
+	measure 'High-value TPV Share' = CALCULATE ( [Segment TPV Share], customer_segments[segment] = "High-value" )
+		formatString: 0.0%
+		displayFolder: 5 Segments
+		lineageTag: 0416a9f8-da4c-587c-be7d-9e18f5682610
+
+	/// TPV share of the At-risk segment.
+	measure 'At-risk TPV Share' = CALCULATE ( [Segment TPV Share], customer_segments[segment] = "At-risk" )
+		formatString: 0.0%
+		displayFolder: 5 Segments
+		lineageTag: 48a69dd7-ccd0-532e-80e0-4977e8575d5f
+
+	/// Days since the last payment.
+	measure 'Customer Recency' = AVERAGE ( customer_segments[recency_days] )
+		formatString: #,0
+		displayFolder: 5 Segments
+		lineageTag: 13dbed30-2174-5645-a0c8-d7a5ced33108
+
+	/// Lifetime TPV of the customer.
+	measure 'Customer Spend' = SUM ( customer_segments[monetary] )
+		formatString: """₹""#,0"
+		displayFolder: 5 Segments
+		lineageTag: c10f0238-ff0b-510f-862a-3dc241d98744
+
+	/// Actual daily attempts.
+	measure 'Actual Volume' = SUM ( forecast_daily[actual_attempts] )
+		formatString: #,0
+		displayFolder: 6 Forecast
+		lineageTag: 7b1b45d7-23f3-5385-b42b-6706e2a2de92
+
+	/// What the model predicted for the 28 days held back for testing.
+	measure 'Hold-out Prediction' = SUM ( forecast_daily[backtest_prediction] )
+		formatString: #,0
+		displayFolder: 6 Forecast
+		lineageTag: 08c018b8-2579-501a-85ef-8d5b96ec5b85
+
+	/// Forecast attempts.
+	measure 'Forecast Volume' = SUM ( forecast_daily[forecast] )
+		formatString: #,0
+		displayFolder: 6 Forecast
+		lineageTag: 73b118d7-6ad7-5325-bc8d-8195609c990e
+
+	/// Lower end of the 80% interval, valid for one day.
+	measure 'Forecast Lower 80' = SUM ( forecast_daily[lower_80] )
+		formatString: #,0
+		displayFolder: 6 Forecast
+		lineageTag: 734b3285-4964-56e1-8f20-d2934f6fdc95
+
+	/// Upper end of the 80% interval, valid for one day.
+	measure 'Forecast Upper 80' = SUM ( forecast_daily[upper_80] )
+		formatString: #,0
+		displayFolder: 6 Forecast
+		lineageTag: 2f951940-14e5-5e80-9eed-92e3fd431990
+
+	/// Average forecast attempts per day.
+	measure 'Avg Daily Forecast' = AVERAGE ( forecast_daily[forecast] )
+		formatString: #,0
+		displayFolder: 6 Forecast
+		lineageTag: 54226a9a-740b-5452-be6b-3597a368a8f4
+
+	/// Forecast attempts, December 2026 to February 2027.
+	measure 'Next 90D Forecast' = CALCULATE ( [Forecast Volume], ALL ( 'Date' ) )
+		formatString: #,0
+		displayFolder: 6 Forecast
+		lineageTag: e6a51d87-65e0-51dc-bc88-1f647e66f3fd
+
+	/// Attempts in the 90 days before the forecast.
+	measure 'Last 90D Actual' = CALCULATE ( [Actual Volume], ALL ( 'Date' ), DATESBETWEEN ( 'Date'[Date], DATE ( 2026, 9, 2 ), DATE ( 2026, 11, 30 ) ) )
+		formatString: #,0
+		displayFolder: 6 Forecast
+		lineageTag: 39f4ba47-94a3-590c-9cdf-7354d6cceff2
+
+	/// Forecast against the 90 days before it.
+	measure 'Expected Growth 90D' = DIVIDE ( [Next 90D Forecast], [Last 90D Actual] ) - 1
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 6 Forecast
+		lineageTag: e7c116f7-25bc-5c7b-868f-ccb13d1c6b99
+
+	/// Average daily error on the hold-out days.
+	measure 'Hold-out MAPE' = 
+			VAR TestDays = FILTER ( ALL ( forecast_daily ), NOT ISBLANK ( forecast_daily[backtest_prediction] ) )
+			RETURN AVERAGEX ( TestDays, DIVIDE ( ABS ( forecast_daily[actual_attempts] - forecast_daily[backtest_prediction] ), forecast_daily[actual_attempts] ) )
+		formatString: 0.0%
+		displayFolder: 6 Forecast
+		lineageTag: e4980325-3644-5d8b-a31c-5b93e2599e63
+
+	/// The day with the highest forecast.
+	measure 'Peak Forecast Day' = 
+			VAR Peak = TOPN ( 1, ALL ( forecast_daily ), forecast_daily[forecast], DESC )
+			RETURN FORMAT ( MAXX ( Peak, forecast_daily[date] ), "d mmm yyyy" )
+		displayFolder: 6 Forecast
+		lineageTag: d8ac0f2b-f16f-5771-9b0c-a583e1c9cb27
+
+	column Placeholder
+		dataType: string
+		isHidden
+		lineageTag: cb196771-acf2-5a6e-87cb-f8c0eb0b0f1b
+		summarizeBy: none
+		sourceColumn: Placeholder
+
+		annotation SummarizationSetBy = User
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Empty = #table(type table [Placeholder = text], {})
+				in
+				    Empty
+
+	annotation PBI_ResultType = Table

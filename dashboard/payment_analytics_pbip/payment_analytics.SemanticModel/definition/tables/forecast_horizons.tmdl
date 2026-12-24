@@ -1,0 +1,73 @@
+/// Forecast totals for the next 30, 60 and 90 days.
+table forecast_horizons
+	lineageTag: 30d7cdbc-0ab5-5c76-b17a-8706f2ba8e37
+
+	column horizon_days
+		dataType: int64
+		formatString: #,0
+		lineageTag: 1a298ae4-8db7-5c64-92ba-053a8e51a0ad
+		summarizeBy: none
+		sourceColumn: horizon_days
+
+		annotation SummarizationSetBy = User
+
+	column period
+		dataType: string
+		formatString: #,0
+		lineageTag: 7ba60331-9174-5d81-8ad7-7b8024f0f66d
+		summarizeBy: none
+		sourceColumn: period
+
+		annotation SummarizationSetBy = User
+
+	column forecast_attempts
+		dataType: int64
+		formatString: #,0
+		lineageTag: 7bf82391-5743-55ea-acb7-f43472ff0286
+		summarizeBy: none
+		sourceColumn: forecast_attempts
+
+		annotation SummarizationSetBy = User
+
+	column avg_per_day
+		dataType: int64
+		formatString: #,0
+		lineageTag: 71df9542-713a-5c57-b614-48c44f47cf7c
+		summarizeBy: none
+		sourceColumn: avg_per_day
+
+		annotation SummarizationSetBy = User
+
+	column peak_day
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 8d3302ee-40eb-512e-a693-ea0715107f8f
+		summarizeBy: none
+		sourceColumn: peak_day
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column peak_day_upper_80
+		dataType: int64
+		formatString: #,0
+		lineageTag: 25bf53a3-eed3-59ac-a9c1-da425758100e
+		summarizeBy: none
+		sourceColumn: peak_day_upper_80
+
+		annotation SummarizationSetBy = User
+
+	partition forecast_horizons = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(Text.TrimEnd(RepoFolder, "\") & "\outputs\forecasting\forecast_horizons.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Kept = Table.SelectColumns(Headers, {"horizon_days", "period", "forecast_attempts", "avg_per_day", "peak_day", "peak_day_upper_80"}),
+				    BlanksToNull = Table.ReplaceValue(Kept, "", null, Replacer.ReplaceValue, Table.ColumnNames(Kept)),
+				    Typed = Table.TransformColumnTypes(BlanksToNull, {{"horizon_days", Int64.Type}, {"period", type text}, {"forecast_attempts", Int64.Type}, {"avg_per_day", Int64.Type}, {"peak_day", type date}, {"peak_day_upper_80", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "payment_analytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "815b6223-2ad6-5a61-af2b-e264d766c435"
+  }
+}

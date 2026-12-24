@@ -1,0 +1,73 @@
+/// One row per date: actual volume, hold-out prediction, forecast and 80% interval.
+table forecast_daily
+	lineageTag: acb23ed2-fd18-5cff-9b25-cc7c056eb0a3
+
+	column date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 961e900c-18f1-5340-ac8d-cc653aadf779
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column actual_attempts
+		dataType: double
+		formatString: #,0
+		lineageTag: e8fd215f-6f49-592e-99ee-3b5c67d6bc38
+		summarizeBy: none
+		sourceColumn: actual_attempts
+
+		annotation SummarizationSetBy = User
+
+	column backtest_prediction
+		dataType: double
+		formatString: #,0
+		lineageTag: 13331e22-afb7-527a-af47-12bd14be3070
+		summarizeBy: none
+		sourceColumn: backtest_prediction
+
+		annotation SummarizationSetBy = User
+
+	column forecast
+		dataType: double
+		formatString: #,0
+		lineageTag: d3af45f0-5114-5b1b-becf-48df3823c28f
+		summarizeBy: none
+		sourceColumn: forecast
+
+		annotation SummarizationSetBy = User
+
+	column lower_80
+		dataType: double
+		formatString: #,0
+		lineageTag: d94a7206-2e12-551c-b006-3527d4e68d37
+		summarizeBy: none
+		sourceColumn: lower_80
+
+		annotation SummarizationSetBy = User
+
+	column upper_80
+		dataType: double
+		formatString: #,0
+		lineageTag: 491ab8d4-02c5-5d90-9788-e668ee337915
+		summarizeBy: none
+		sourceColumn: upper_80
+
+		annotation SummarizationSetBy = User
+
+	partition forecast_daily = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(Text.TrimEnd(RepoFolder, "\") & "\data\processed\forecast_daily.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Kept = Table.SelectColumns(Headers, {"date", "actual_attempts", "backtest_prediction", "forecast", "lower_80", "upper_80"}),
+				    BlanksToNull = Table.ReplaceValue(Kept, "", null, Replacer.ReplaceValue, Table.ColumnNames(Kept)),
+				    Typed = Table.TransformColumnTypes(BlanksToNull, {{"date", type date}, {"actual_attempts", type number}, {"backtest_prediction", type number}, {"forecast", type number}, {"lower_80", type number}, {"upper_80", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
