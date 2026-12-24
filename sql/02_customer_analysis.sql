@@ -138,6 +138,7 @@ ORDER BY avg_lifetime_tpv_inr DESC;
 
 -- @name: cust_07_rfm_scores
 -- Q: SQL version of RFM scoring: score each customer 1-5 on Recency, Frequency, Monetary (NTILE)
+-- customer_id breaks ties, so every run gives the same scores
 WITH rfm AS (
     SELECT customer_id,
            DATEDIFF('2026-11-30', MAX(transaction_date)) AS recency_days,
@@ -149,9 +150,9 @@ WITH rfm AS (
 ),
 scored AS (
     SELECT customer_id, recency_days, frequency, monetary,
-           NTILE(5) OVER (ORDER BY recency_days DESC) AS r_score,   -- recent = 5
-           NTILE(5) OVER (ORDER BY frequency)         AS f_score,
-           NTILE(5) OVER (ORDER BY monetary)          AS m_score
+           NTILE(5) OVER (ORDER BY recency_days DESC, customer_id) AS r_score,   -- recent = 5
+           NTILE(5) OVER (ORDER BY frequency, customer_id)         AS f_score,
+           NTILE(5) OVER (ORDER BY monetary, customer_id)          AS m_score
     FROM rfm
 )
 SELECT CASE WHEN r_score >= 4 AND f_score >= 4 AND m_score >= 4 THEN 'Champions'

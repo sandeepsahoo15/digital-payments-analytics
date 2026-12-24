@@ -1,7 +1,7 @@
 rfm_segment,customers,avg_recency_days,avg_frequency,avg_monetary_inr,tpv_share_pct
-Champions,3577,2,85.2,110626,44.4
-Loyal,4555,16,44.8,51730,26.4
-At Risk - High Value,1915,143,52.9,78073,16.8
-Needs Attention,2829,96,20.4,17900,5.7
-Hibernating,4179,190,8.1,9037,4.2
-New / Promising,2090,2,9.2,10802,2.5
+Champions,3576,2,84.9,110545,44.3
+Loyal,4590,16,44.8,51510,26.5
+At Risk - High Value,1917,143,53.0,78169,16.8
+Needs Attention,2777,95,20.4,17873,5.6
+Hibernating,4210,190,8.2,9122,4.3
+New / Promising,2075,2,9.1,10699,2.5

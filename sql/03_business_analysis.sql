@@ -196,7 +196,7 @@ SELECT merchant_category,
 FROM transactions
 WHERE is_success = 1
 GROUP BY merchant_category
-ORDER BY lift_pct DESC;
+ORDER BY lift_pct DESC, merchant_category;
 
 -- @name: biz_15_campaign_roi
 -- Q: Did the Mar-May 2026 cashback campaign pay back? Campaign users vs other users who joined the same months.
@@ -221,4 +221,5 @@ SELECT CASE WHEN is_campaign_user = 1 THEN 'Cashback campaign' ELSE 'Other chann
        ROUND(SUM(fee_revenue) - SUM(cashback), 0)     AS net_contribution_inr,
        ROUND(100 * AVG(active_now), 1)                AS pct_active_oct_nov
 FROM value
-GROUP BY user_group;
+GROUP BY user_group
+ORDER BY user_group;
