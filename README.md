@@ -45,11 +45,11 @@ Real payments data is confidential, so the dataset is **synthetic and clearly do
 
 **Dimensions:** 12 months · 26 cities in 16 states (Tier 1/2/3) · 10 merchant categories · 4 payment methods (UPI, Card, Wallet, BNPL) · 3 devices · 5 partner banks · 5 acquisition channels · 5 age groups.
 
-**Cleaning** ([`python/01_data_cleaning.py`](python/01_data_cleaning.py), log in [`outputs/data_quality_report.csv`](outputs/data_quality_report.csv)): removed 150 duplicate transactions and 23 impossible amounts (above ₹2 lakh), fixed 40 sign errors, standardised ~4,300 inconsistent labels (`upi`, `UPI `, `SUCCESS`), filled 800 missing device values, and flagged (but kept) 11,596 statistical outliers that are genuine large purchases.
+**Cleaning** ([`python/01_data_cleaning.py`](python/01_data_cleaning.py), log in [`outputs/data_quality_report.csv`](outputs/data_quality_report.csv)): removed 150 duplicate transactions and 23 impossible amounts (above ₹2 lakh), fixed 40 sign errors, standardised ~4,300 inconsistent labels (`upi`, `UPI `, `SUCCESS`), filled 799 missing device values, and flagged (but kept) 11,596 statistical outliers that are genuine large purchases.
 
 ## Technology Stack
 
-- **MySQL 8** (tested on MariaDB 10.11): schema, indexes, 30 analytical queries
+- **MySQL 8** (tested on MySQL 8.0 and MariaDB 10.11): schema, indexes, 30 analytical queries
 - **Python**: pandas, NumPy, Matplotlib, Seaborn, scikit-learn, statsmodels
 - **Power BI**: 4-page dashboard, DAX measures, custom theme
 - **Excel**: KPI dashboard with month selector (INDEX/MATCH, SUMIFS)
@@ -199,7 +199,7 @@ Full memo with owners: [`INSIGHTS.md`](INSIGHTS.md).
 | Average transaction value | ₹1,237 |
 | Success rate | 95.7% |
 | Active customers | 19,145 |
-| SQL queries | 30, all tested on MySQL-compatible server |
+| SQL queries | 30, all tested on MySQL 8.0 |
 | Segments | 5 (RFM + K-Means) |
 | Churn model | AUC 0.83 on hold-out data |
 | Forecast accuracy | 4.7% MAPE on 28-day hold-out |
@@ -216,6 +216,8 @@ python python/00_generate_data.py
 python python/01_data_cleaning.py
 
 # 2. Load MySQL and run the SQL analyses (run from the repository root)
+#    MySQL 8 blocks loading local files by default, so allow it once first
+mysql -u root -p -e "SET GLOBAL local_infile = 1"
 mysql --local-infile=1 -u root -p < sql/00_schema.sql
 MYSQL_PASSWORD=yourpassword python python/sql_runner.py
 
@@ -226,6 +228,13 @@ python python/04_transaction_forecasting.py
 
 # Or all of the above in one go:
 python python/run_pipeline.py --skip-generate
+```
+
+On Windows PowerShell, use these for the last two commands of step 2:
+
+```powershell
+cmd /c "mysql --local-infile=1 -u root -p < sql\00_schema.sql"
+$env:MYSQL_PASSWORD = "yourpassword"; python python/sql_runner.py
 ```
 
 `data/processed/transactions_clean.csv` (113 MB) is not committed because of GitHub's file-size limit; step 1 recreates it in about 15 seconds.

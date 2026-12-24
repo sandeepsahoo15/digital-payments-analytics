@@ -2,7 +2,8 @@
 -- 00_schema.sql  |  Create the database, tables, indexes, and load data
 -- Run from the repository root (so the relative CSV paths resolve):
 --   mysql --local-infile=1 -u root -p < sql/00_schema.sql
--- Prerequisite: python python/01_data_cleaning.py  (creates data/processed/*.csv)
+-- Prerequisites: python python/01_data_cleaning.py  (creates data/processed/*.csv)
+--                SET GLOBAL local_infile = 1;        (once, as admin: MySQL 8 has it off by default)
 -- MySQL 8.0+ (also tested on MariaDB 10.11)
 -- =====================================================================
 

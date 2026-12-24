@@ -84,8 +84,9 @@ cols = ["transaction_id", "customer_id", "merchant_id", "transaction_datetime", 
         "upi_bank", "transaction_status", "failure_reason", "is_success", "customer_type", "cashback",
         "merchant_fee", "is_amount_outlier"]
 tx = tx[cols]
-tx.to_csv(PROC / "transactions_clean.csv", index=False, date_format="%Y-%m-%d %H:%M:%S")
-cust.to_csv(PROC / "customers_clean.csv", index=False)
-mer.to_csv(PROC / "merchants_clean.csv", index=False)
+# "\n" line endings on every OS: MySQL LOAD DATA would otherwise keep Windows' "\r" in the last column
+tx.to_csv(PROC / "transactions_clean.csv", index=False, date_format="%Y-%m-%d %H:%M:%S", lineterminator="\n")
+cust.to_csv(PROC / "customers_clean.csv", index=False, lineterminator="\n")
+mer.to_csv(PROC / "merchants_clean.csv", index=False, lineterminator="\n")
 pd.DataFrame(log).to_csv(OUT / "data_quality_report.csv", index=False)
 print(f"Clean transactions: {len(tx):,}  ->  data/processed/")

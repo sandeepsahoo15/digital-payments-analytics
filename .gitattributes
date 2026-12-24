@@ -1,0 +1,6 @@
+# Same line endings on every OS: MySQL LOAD DATA expects "\n"
+*.csv text eol=lf
+
+# GitHub language bar: count the SQL, and leave out the notebook (mostly embedded chart images)
+*.sql linguist-detectable linguist-language=SQL
+*.ipynb linguist-documentation
